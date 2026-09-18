@@ -1,0 +1,135 @@
+---
+title: "Soil Health Under Tight Margins: The Business Case Producers Actually Face"
+description: "Why soil health practices need a private business case on the Canadian Prairies, using the 2026 Saskatchewan Crop Planning Guide to estimate the thresholds a practice has to meet."
+date: 2026-11-29
+categories: [soil health, policy, farm economics, carbon markets]
+image: breakeven_yield.png
+---
+
+## Soil health, private goods and public goods
+
+A recent article in *npj Sustainable Agriculture* by Dr. Kate Congreves argues that agricultural science needs to engage with moral philosophy, and proposes regenerative agriculture as an ethic that grants moral worth to the ecological processes that sustain life ([Congreves 2025](https://doi.org/10.1038/s44264-025-00071-3)). It is an important contribution to soil health discussions, and I read it as an aspirational one: a description of how we should value soil.
+
+This article asks a more practical question. Given the institutions we actually have, what will lead producers to invest in soil health?
+
+Nobel laureate Dr. Elinor Ostrom's work on institutions has shaped how I think about this ([Ostrom 2005](https://doi.org/10.2307/j.ctt7s7wm)). Her central point is that outcomes follow from the rules people actually operate under, not from the outcomes we would like. Soil health is a useful case because its costs and benefits fall in different places:
+
+| | **Private (the producer)** | **Public (society)** |
+|---|---|---|
+| **Costs** | Direct: seed, equipment, extra field passes, sampling, advice. Opportunity: yield drag in transition years, delayed seeding, management time | Program spending, research, measurement and verification systems |
+| **Benefits** | Yield and yield stability, water-holding capacity, reduced erosion on their own land, input savings, long-term land value | Carbon sequestration, water quality, reduced downstream sediment and flooding, biodiversity |
+
+: Who pays for soil health and who benefits. {#tbl-quadrant}
+
+The problem sits on the diagonal. Producers carry the private costs, while a large share of the benefits flow to the public, and there are few reliable ways for producers to be paid for those public benefits.
+
+## Producers are CEOs of capital-intensive businesses
+
+Prairie grain farms are sophisticated businesses with large investments in land, machinery and inputs. The 2026 Saskatchewan Crop Planning Guide estimates machinery investment of roughly \$445 to \$568 per cultivated acre, and land values of roughly \$3,100 to \$3,600 per acre, depending on soil zone ([Saskatchewan Ministry of Agriculture 2026](https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/crops-and-irrigation/crop-guides-publications-and-statistics)).
+
+These businesses are also price takers on both sides of the ledger. They buy fertilizer, fuel, seed and equipment in concentrated input markets, and they sell into highly competitive global commodity markets where Canadian wheat and canola compete on price. Since the settlement of the Prairies, the institutions around producers, from freight rate policies to grain marketing to research priorities, have asked them to produce as much as possible, as cheaply as possible, for export. They have been tremendously successful at it. Producers are doing exactly what those institutions were designed to incentivize.
+
+Producers are also not simply maximizing average profit. They are managing risk. A farm with debt, land payments and large input bills has to survive its worst year, not just perform well on average. A recent University of Illinois analysis of nitrogen rates for corn shows why this matters ([Coppess et al. 2026](https://farmdocdaily.illinois.edu/2026/09/conservation-risk-part-4-approaching-the-nitrogen-application-question.html)). Across modelled years, applying more nitrogen than the economic optimum cost between \$1 and \$26 per acre. Applying less in the wrong year cost close to 11 bushels per acre in one year, a loss of \$44 to \$55 per acre that falls within the crop insurance deductible and is absorbed by the farmer. The authors conclude that the risk of losing yield outweighs the risk of paying for nitrogen the crop does not use, and they note that crop insurance, lenders and the fertilizer industry all account for that risk.
+
+Saskatchewan's own planning guidance reflects the same logic. The Crop Planning Guide budgets each crop for a target yield at the 80th percentile of producer yields, and costs fertilizer at the nutrients the crop would remove at that yield. Official planning, in other words, budgets inputs for a good year.
+
+## Programs that pay for public goods are too small and uncertain
+
+Public payment programs for environmental benefits are limited partly because the public appetite to fund them is limited. Cost of living has been Canadians' top concern through 2026: in April 2026, 59% of Canadians named the high cost of living as a top issue ([Angus Reid Institute 2026](https://angusreid.org/carney-one-year-approval-campaign-promises-liberals/)). In 2025, 24.0% of people in Canada lived in a food-insecure household ([PROOF 2026](https://proof.utoronto.ca/2026/new-data-on-household-food-insecurity-in-2025/)). In a June 2026 survey, only one in 10 Canadians ranked climate among the country's top two priorities, down from 21% the year before ([RBC Climate Action Institute 2026](https://www.rbc.com/en/thought-leadership/climate-action/consumer-pulse-check-urgent-action-yes-but-balanced-with-economic-priorities/)).
+
+The programs that do exist are real, but none is built to carry a long-term investment decision:
+
+- **On-Farm Climate Action Fund.** A \$704.1 million federal fund that cost-shares nitrogen management, cover cropping and rotational grazing, now extended to 2028 ([AAFC](https://agriculture.canada.ca/en/agricultural-programs-and-services/agricultural-climate-solutions-farm-climate-action-fund-0)). It pays part of the cost of adoption, not for outcomes, and it is time-limited.
+- **ALUS.** A community-led program that makes annual per-acre payments for ecosystem services, with over 2,100 farmers in 41 communities ([ALUS](https://alus.ca/)). It is a strong model, but it focuses on marginal and ecologically sensitive land rather than soil health on productive cropland.
+- **Federal Enhanced Soil Organic Carbon offset protocol.** Under Canada's Greenhouse Gas Offset Credit System, the protocol was still listed as under development in mid-2026, four years after the offset regulations were published ([ECCC](https://www.canada.ca/en/environment-climate-change/services/climate-change/pricing-pollution-how-it-will-work/output-based-pricing-system/federal-greenhouse-gas-offset-system/protocols.html)).
+- **Alberta's Conservation Cropping Protocol.** Once the province's most widely used agricultural offset protocol, it ended on December 31, 2021, because reduced tillage had become common practice and no longer met Alberta's additionality requirements ([Government of Alberta](https://www.alberta.ca/agricultural-carbon-offsets)).
+
+The Alberta case shows the structural problem with offsets. Offsets only pay for practices that would not happen anyway. That creates a closed loop:
+
+- **If a practice pays off privately and will see widespread uptake, offset systems will not pay for it,** so the private case is the only case.
+- **If a practice does not pay off privately, the public payment is small, temporary and uncertain,** so investing on the strength of it is not a sound decision for a CEO.
+
+## Soil health has to make sense as a private investment
+
+Current institutions do not provide a mechanism strong enough to support private investment in the public benefits of soil health. Until they do, the case for soil health needs to be made in private terms: yield, yield stability and reduced risk.
+
+There is evidence for the yield side of that case, which I discussed in an [earlier article on soil organic carbon and crop yields](https://krotovina.ca/posts/soc-crop-yields/). The evidence on yield stability, meaning whether higher soil organic carbon reduces yield losses in dry or otherwise stressful years, needs more research, and it is the part of the private case that matters most to a producer managing risk.
+
+One reasonable objection is that farm families think long-term. Owned land justifies a lower discount rate, and the Crop Planning Guide itself charges only a 1.5% opportunity cost on owned land equity, compared with 5.68% interest on variable expenses. Intergenerational benefits are real, and I would expect farmers to value them more than the general population does.
+
+A lower discount rate helps less than it might seem, though. For a practice with an ongoing annual cost, the discount rate has little effect. If a practice costs \$25 per acre every year and its benefit arrives immediately, it needs \$25 per acre of benefit every year at any rate. If the benefit is delayed, a lower rate helps only modestly:
+
+| Benefit timing | Horizon | Annual benefit needed at 1.5% | At 5.68% |
+|---|---|---|---|
+| Immediate | Any | \$25.00 | \$25.00 |
+| Starts after 3 years | 10 years | \$36.54 | \$39.05 |
+| Starts after 3 years | 20 years | \$30.11 | \$32.40 |
+| Ramps up over 5 years | 10 years | \$31.67 | \$32.89 |
+| Ramps up over 5 years | 20 years | \$28.19 | \$29.49 |
+
+: Annual benefit needed to break even for a practice costing \$25 per acre per year, at the guide's land opportunity cost (1.5%) and operating interest rate (5.68%). Benefits and costs are held constant, and benefits are treated as certain. {#tbl-discount}
+
+The lower rate matters much more for one-time investments. For a one-time cost of \$100 per acre with immediate, lasting benefits, the annual benefit needed over 20 years is \$5.82 at 1.5% and \$8.49 at 5.68%, a difference of almost a half. The intergenerational argument is strongest for practices with an up-front cost and lasting benefits, not for practices that add a cost every year. And a low discount rate does not pay this year's bills: a practice still has to fit within the cash margin the business has.
+
+## How high is the bar?
+
+The Crop Planning Guide gives a clear picture of the margins a practice has to fit inside. Using the guide's figures for the Black soil zone, with the same expenses but Black soil zone average yields rather than target yields:
+
+| Black soil zone, 2026 | Canola | Hard red spring wheat |
+|---|---|---|
+| Price (\$/bu) | 13.20 | 7.00 |
+| Saskatchewan Black soil zone average yield (bu/ac) | 39.92 | 53.85 |
+| Return over variable expenses at average yield (\$/ac) | 98.42 | 27.90 |
+| Return over total expenses at average yield (\$/ac) | -97.07 | -167.59 |
+| Crop and hail insurance premiums (\$/ac) | 25.25 | 19.00 |
+
+: Margins at Black soil zone average yields. From the 2026 Saskatchewan Crop Planning Guide. Total expenses include land and machinery opportunity costs and exclude owner labour and management. {#tbl-margins}
+
+Return over total expenses is negative in both cases, but that figure includes land and machinery opportunity costs, so it is not a cash loss. The more useful number is the return over variable expenses, the cash margin in a typical year. In the Brown and Dark Brown zones, spring wheat does not even cover its variable expenses at average yields.
+
+Now consider a soil health practice that costs \$25 per acre per year, for example cover crop seed and an extra field pass. In a typical year in the Black zone, that is about a quarter of the canola margin and about 90% of the spring wheat margin. To break even, it needs to raise yield by about 1.9 bushels of canola or 3.6 bushels of wheat per acre, every year (@fig-breakeven). If a practice causes a transition-year yield dip, the gap widens: a \$25 cost plus a two-bushel wheat loss is about \$39 per acre, more than the entire average-year margin.
+
+In my earlier article on soil organic carbon and crop yields, a one percentage point increase in SOC was associated with about 3.9 bushels per acre more wheat and 2.4 bushels per acre more canola. At guide prices, that is worth about \$27 to \$31 per acre per year. So the \$25 practice would pay for itself through yield only after raising SOC by roughly 0.8 to 0.9 percentage points. That is a large change: in the top 15 cm, it represents roughly 15 Mg of carbon per hectare, an amount that typically takes decades to accumulate. For a practice with annual costs, the cost arrives every year from the start, and the yield benefit arrives slowly.
+
+![Yield gain needed to break even as a share of Saskatchewan Black soil zone average yield, for added practice costs from \$0 to \$50 per acre per year. 2026 Saskatchewan Crop Planning Guide prices and average yields. The shaded band shows the range of crop and hail insurance premiums for canola and spring wheat.](breakeven_yield.png){#fig-breakeven}
+
+Crop and hail insurance premiums give a useful benchmark for what producers already pay to reduce risk: about \$19 to \$25 per acre for protection that pays out with certainty when a covered loss occurs. A soil health practice that claims to reduce drought losses is competing with that benchmark, with a slower, less certain and harder-to-verify payout.
+
+Under these margins, a soil health practice is viable for the farm business only if it does at least one of four things:
+
+1. **Raises yield enough to cover its cost,** roughly 5 to 7% of average yield in the examples above, within a time frame the business can carry.
+2. **Lowers other costs.** Reduced tillage cut fuel and labour costs, while conserving soil moisture and reducing erosion. Those private benefits, not carbon payments, are why it spread across the Prairies.
+3. **Reduces downside risk by an amount worth paying for,** judged against what insurance already costs.
+4. **Increases upside potential by an amount worth paying for,** for example by building a pool of organic nitrogen that mineralizes most in warm, moist years, when crops can use it to reach higher yields.
+
+A practice that adds cost without doing at least one of these is not a hard sell because producers lack information or concern. It is not viable in a business operating under these margins.
+
+## What this means
+
+**For researchers,** soil health results should be reported in the terms of the decision producers face: yield stability across wet and dry years, upside potential in good years, transition-year risk and who carries it, payback period, and effects on land value. Average yield differences alone do not answer the question a farm manager is asking.
+
+**For policy,** a more realistic direction than paying for hard-to-measure public benefits is to underwrite the risk of transition. Nitrogen insurance is one example. [Mandrini et al. (2025)](https://www.nature.com/articles/s43247-025-03008-3) propose an insurance product that protects farmers who follow lower, science-based nitrogen recommendations against the yield loss of an unfavourable year. It is an institution designed around the farmer's risk rather than against it. Additionally, farmers that reduce their risks by increasing soil health should see a benefit in terms of reduced insurance premiums, an approach Alberta's Agriculture Financial Services Corporation is [currently piloting](https://afsc.ca/news/pilot-project-explores-boosting-resilience-through-soil-organic-carbon/)
+
+**Limitations.** Some practices with high public value will never pass the private test, such as riparian buffers and wetland retention on productive land. Those are where direct payment programs like ALUS make sense, and the argument here does not apply to them. The Crop Planning Guide figures are provincial estimates, and the guide itself notes that its prices may not reflect current local prices. The \$25 practice cost is illustrative rather than the cost of a specific practice. The SOC and yield relationship is an association across fields, and a management-driven SOC increase may deliver less yield than that relationship suggests. The nitrogen analysis is for Illinois corn: the asymmetry in risk should carry over to Prairie crops, but the magnitudes will differ. Finally, the private case for soil health rests most on yield stability and upside potential, and that is where the Prairie evidence is weakest.
+
+In a democracy where cost of living dominates public concern, policies seen to raise food costs in order to produce public goods are very unlikely to win public support. Soil health will scale when it makes sense on the farm, under the margins farmers actually face.
+
+## References
+
+Agriculture Financial Services Corporation. 2025. Pilot project explores boosting resilience through soil organic carbon. <https://afsc.ca/news/pilot-project-explores-boosting-resilience-through-soil-organic-carbon/>
+
+Angus Reid Institute. 2026. Election +365: A year post-Carney win. <https://angusreid.org/carney-one-year-approval-campaign-promises-liberals/>
+
+Congreves, K. A. 2025. Agricultural environmental ethics: an emerging way to understand and solve sustainability challenges. *npj Sustainable Agriculture* 3: 28. <https://doi.org/10.1038/s44264-025-00071-3>
+
+Coppess, J., M. Liu, E. J. Diaz-Vallejo and N. Loduca. 2026. Conservation & Risk, Part 4: Approaching the Nitrogen Application Question. *farmdoc daily* (16):162. University of Illinois at Urbana-Champaign.<https://farmdocdaily.illinois.edu/2026/09/conservation-risk-part-4-approaching-the-nitrogen-application-question.html>
+
+Mandrini, G., et al. 2025. A market-based insurance approach aligns environmental and economic outcomes in maize nitrogen management. *Communications Earth & Environment*. <https://www.nature.com/articles/s43247-025-03008-3>
+
+Ostrom, E. 2005. *Understanding Institutional Diversity*. Princeton University Press. <https://doi.org/10.2307/j.ctt7s7wm>
+
+PROOF. 2026. New data on household food insecurity in 2025. University of Toronto. <https://proof.utoronto.ca/2026/new-data-on-household-food-insecurity-in-2025/>
+
+RBC Climate Action Institute. 2026. Consumer Pulse Check: Urgent action, yes, but balanced with economic priorities. <https://www.rbc.com/en/thought-leadership/climate-action/consumer-pulse-check-urgent-action-yes-but-balanced-with-economic-priorities/>
+
+Saskatchewan Ministry of Agriculture. 2026. *Crop Planning Guide 2026*. <https://publications.saskatchewan.ca/api/v1/products/127932/formats/153137/download>

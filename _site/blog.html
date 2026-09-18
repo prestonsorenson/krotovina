@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Articles – Krotovina Data Insights</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-d31a0c91b01e363be7b7a36e602e2c70.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-date','listing-title','listing-author','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+<link rel="alternate" type="application/rss+xml" title="Krotovina Data Insights" href="blog.xml" data-external="1"></head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Krotovina Data Insights</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./services.html"> 
+<span class="menu-text">Services</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./blog.html" aria-current="page"> 
+<span class="menu-text">Articles</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./contact.html"> 
+<span class="menu-text">Contact</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(13)</span></div><div class="category" data-category="QWxiZXJ0YQ==">Alberta <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y2Fub2xh">canola <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Y2FyYm9uJTIwbWFya2V0cw==">carbon markets <span class="quarto-category-count">(5)</span></div><div class="category" data-category="Y2xpbWF0ZSUyMHJpc2s=">climate risk <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Y2xpbWF0ZSUyMHNjZW5hcmlvcw==">climate scenarios <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Y2xpbWF0ZSUyMHZhcmlhYmlsaXR5">climate variability <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y29tbWVudGFyeQ==">commentary <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y29udGFtaW5hdGVkJTIwc2l0ZXM=">contaminated sites <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y3JvcCUyMHlpZWxk">crop yield <span class="quarto-category-count">(3)</span></div><div class="category" data-category="ZmFybSUyMGVjb25vbWljcw==">farm economics <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TU1SVg==">MMRV <span class="quarto-category-count">(4)</span></div><div class="category" data-category="bm8tdGlsbA==">no-till <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cGFyZW50JTIwbWF0ZXJpYWw=">parent material <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cG9saWN5">policy <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cHJlZGljdGl2ZSUyMG1vZGVsbGluZw==">predictive modelling <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cHJlZGljdGl2ZSUyMHNvaWwlMjBtYXBwaW5n">predictive soil mapping <span class="quarto-category-count">(3)</span></div><div class="category" data-category="cHJvY2VzcyUyMG1vZGVsbGluZw==">process modelling <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Ug==">R <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cmVtb3RlJTIwc2Vuc2luZw==">remote sensing <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c2FtcGxpbmclMjBkZXNpZ24=">sampling design <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U2Fza2F0Y2hld2Fu">Saskatchewan <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c29pbCUyMGNhcmJvbg==">soil carbon <span class="quarto-category-count">(8)</span></div><div class="category" data-category="c29pbCUyMGRhdGE=">soil data <span class="quarto-category-count">(3)</span></div><div class="category" data-category="c29pbCUyMGhlYWx0aA==">soil health <span class="quarto-category-count">(2)</span></div><div class="category" data-category="c29pbCUyMG1hcHBpbmc=">soil mapping <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c29pbCUyMG1lYXN1cmVtZW50">soil measurement <span class="quarto-category-count">(4)</span></div><div class="category" data-category="c29pbCUyMG1vbml0b3Jpbmc=">soil monitoring <span class="quarto-category-count">(1)</span></div></div></div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Articles</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+
+
+
+
+<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
+<div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-categories="c29pbCUyMGNhcmJvbiUyQ3NvaWwlMjBoZWFsdGglMkNwYXJlbnQlMjBtYXRlcmlhbCUyQ0FsYmVydGElMkNTYXNrYXRjaGV3YW4=" data-listing-date-sort="1796533200000" data-listing-file-modified-sort="1796400729342" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1660">
+<div class="thumbnail"><a href="./posts/parent-material-soc/index.html" class="no-external-icon">
+
+<img loading="lazy" src="./posts/parent-material-soc/pm_effects.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/parent-material-soc/index.html" class="no-external-icon">You Can’t Out-Farm Your Parent Material</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGNhcmJvbg=='); return false;">soil carbon</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGhlYWx0aA=='); return false;">soil health</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cGFyZW50JTIwbWF0ZXJpYWw='); return false;">parent material</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QWxiZXJ0YQ=='); return false;">Alberta</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('U2Fza2F0Y2hld2Fu'); return false;">Saskatchewan</div>
+
+</div>
+<div class="listing-description">
+<a href="./posts/parent-material-soc/index.html" class="no-external-icon">
+<p>Soil carbon cores from Alberta and Saskatchewan show that coarse, water-sorted soils hold less carbon than glacial till at the same climate. What that means for soil health benchmarks and carbon programs.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/parent-material-soc/index.html" class="no-external-icon">
+<div class="listing-date">
+Dec 6, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-categories="c29pbCUyMGhlYWx0aCUyQ3BvbGljeSUyQ2Zhcm0lMjBlY29ub21pY3MlMkNjYXJib24lMjBtYXJrZXRz" data-listing-date-sort="1795928400000" data-listing-file-modified-sort="1796400729366" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2536">
+<div class="thumbnail"><a href="./posts/soil-health-business-case/index.html" class="no-external-icon">
+
+<img loading="lazy" src="./posts/soil-health-business-case/breakeven_yield.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/soil-health-business-case/index.html" class="no-external-icon">Soil Health Under Tight Margins: The Business Case Producers Actually Face</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGhlYWx0aA=='); return false;">soil health</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cG9saWN5'); return false;">policy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('ZmFybSUyMGVjb25vbWljcw=='); return false;">farm economics</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2FyYm9uJTIwbWFya2V0cw=='); return false;">carbon markets</div>
+
+</div>
+<div class="listing-description">
+<a href="./posts/soil-health-business-case/index.html" class="no-external-icon">
+<p>Why soil health practices need a private business case on the Canadian Prairies, using the 2026 Saskatchewan Crop Planning Guide to estimate the thresholds a practice has to meet.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/soil-health-business-case/index.html" class="no-external-icon">
+<div class="listing-date">
+Nov 29, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-categories="c29pbCUyMGNhcmJvbiUyQ3NhbXBsaW5nJTIwZGVzaWduJTJDcHJlZGljdGl2ZSUyMHNvaWwlMjBtYXBwaW5nJTJDUg==" data-listing-date-sort="1795064400000" data-listing-file-modified-sort="1796400729356" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="14" data-listing-word-count-sort="2659">
+<div class="thumbnail"><a href="./posts/sampling-designs/index.html" class="no-external-icon">
+
+<img loading="lazy" src="./posts/sampling-designs/design_maps.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/sampling-designs/index.html" class="no-external-icon">Where to Collect Soil Samples? Key Considerations When Designing a Soil Sampling Campaign</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGNhcmJvbg=='); return false;">soil carbon</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c2FtcGxpbmclMjBkZXNpZ24='); return false;">sampling design</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cHJlZGljdGl2ZSUyMHNvaWwlMjBtYXBwaW5n'); return false;">predictive soil mapping</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
+
+</div>
+<div class="listing-description">
+<a href="./posts/sampling-designs/index.html" class="no-external-icon">
+<p>Discussion of different sampling designs for field research to sampling designs built for predictive soil mapping, with a comparison of three designs on a Saskatchewan farm and R code.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/sampling-designs/index.html" class="no-external-icon">
+<div class="listing-date">
+Nov 19, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="3" data-categories="c29pbCUyMGNhcmJvbiUyQ3NvaWwlMjBtZWFzdXJlbWVudCUyQ3NvaWwlMjBkYXRh" data-listing-date-sort="1794546000000" data-listing-file-modified-sort="1796400729339" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="15" data-listing-word-count-sort="2977">
+<div class="thumbnail"><a href="./posts/fixed-depth-vs-esm/index.html" class="no-external-icon">
+
+<img loading="lazy" src="./posts/fixed-depth-vs-esm/esm_cumulative.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/fixed-depth-vs-esm/index.html" class="no-external-icon">Fixed Depth vs Equivalent Soil Mass: Why Soil Carbon Stocks Need a Common Reference Mass</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGNhcmJvbg=='); return false;">soil carbon</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMG1lYXN1cmVtZW50'); return false;">soil measurement</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGRhdGE='); return false;">soil data</div>
+
+</div>
+<div class="listing-description">
+<a href="./posts/fixed-depth-vs-esm/index.html" class="no-external-icon">
+<p>Comparing soil carbon stocks to a fixed depth can create apparent gains or losses that are really changes in bulk density. Here is how the equivalent soil mass approach fixes that, with R code to calculate it.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/fixed-depth-vs-esm/index.html" class="no-external-icon">
+<div class="listing-date">
+Nov 13, 2026
+</div>
+<div class="listing-author">
+Preston Sorenson
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="4" data-categories="Y29udGFtaW5hdGVkJTIwc2l0ZXMlMkNzb2lsJTIwZGF0YSUyQ3NvaWwlMjBtZWFzdXJlbWVudA==" data-listing-date-sort="1794200400000" data-listing-file-modified-sort="1796400729344" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1032">
+<div class="thumbnail"><a href="./posts/plume-sampling/index.html" class="no-external-icon">
+
+<img loading="lazy" src="./posts/plume-sampling/plume_sparse.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/plume-sampling/index.html" class="no-external-icon">How Many Samples Does It Take to Map a Contaminated Soil Plume Accurately?</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y29udGFtaW5hdGVkJTIwc2l0ZXM='); return false;">contaminated sites</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGRhdGE='); return false;">soil data</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMG1lYXN1cmVtZW50'); return false;">soil measurement</div>
+
+</div>
+<div class="listing-description">
+<a href="./posts/plume-sampling/index.html" class="no-external-icon">
+<p>A Monte Carlo study of 90,000 simulated contaminant plumes shows how sampling intensity drives the accuracy of plume volume estimates, and why most site assessments should plan for hundreds of samples, not dozens.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/plume-sampling/index.html" class="no-external-icon">
+<div class="listing-date">
+Nov 9, 2026
+</div>
+<div class="listing-author">
+Preston Sorenson
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="5" data-categories="Y2xpbWF0ZSUyMHJpc2slMkNjYW5vbGElMkNjbGltYXRlJTIwc2NlbmFyaW9zJTJDY3JvcCUyMHlpZWxk" data-listing-date-sort="1793941200000" data-listing-file-modified-sort="1796400729335" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1470">
+<div class="thumbnail"><a href="./posts/canola-seeding-dates/index.html" class="no-external-icon">
+
+<img loading="lazy" src="./posts/canola-seeding-dates/fig1_loss_by_seeding_date.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/canola-seeding-dates/index.html" class="no-external-icon">Can Earlier Seeding Help Reduce Canola Heat Stress Losses?</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2xpbWF0ZSUyMHJpc2s='); return false;">climate risk</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2Fub2xh'); return false;">canola</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2xpbWF0ZSUyMHNjZW5hcmlvcw=='); return false;">climate scenarios</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y3JvcCUyMHlpZWxk'); return false;">crop yield</div>
+
+</div>
+<div class="listing-description">
+<a href="./posts/canola-seeding-dates/index.html" class="no-external-icon">
+<p>Using 26 downscaled climate models, I tested how much shifting canola seeding dates could reduce flowering heat stress in Saskatchewan, what limits how early producers can seed, and what the benefit is worth per acre.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/canola-seeding-dates/index.html" class="no-external-icon">
+<div class="listing-date">
+Nov 6, 2026
+</div>
+<div class="listing-author">
+Preston Sorenson
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="6" data-categories="c29pbCUyMGNhcmJvbiUyQ01NUlYlMkNjYXJib24lMjBtYXJrZXRzJTJDc29pbCUyMG1lYXN1cmVtZW50" data-listing-date-sort="1792728000000" data-listing-file-modified-sort="1796400729336" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1907">
+<div class="thumbnail"><a href="./posts/detecting-soil-carbon-change/detecting-soil-carbon-change.html" class="no-external-icon">
+
+<img loading="lazy" src="./posts/detecting-soil-carbon-change/power_vs_real_rates.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/detecting-soil-carbon-change/detecting-soil-carbon-change.html" class="no-external-icon">How Many Soil Samples Does It Take to Detect a Soil Carbon Change?</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGNhcmJvbg=='); return false;">soil carbon</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('TU1SVg=='); return false;">MMRV</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2FyYm9uJTIwbWFya2V0cw=='); return false;">carbon markets</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMG1lYXN1cmVtZW50'); return false;">soil measurement</div>
+
+</div>
+<div class="listing-description">
+<a href="./posts/detecting-soil-carbon-change/detecting-soil-carbon-change.html" class="no-external-icon">
+<p>Soil carbon gains from practices like no-till and cover cropping are small and slow. Using real repeat-sample data and the VM0042 methodology, here is what it actually takes to detect a short term change in soil organic carbon.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/detecting-soil-carbon-change/detecting-soil-carbon-change.html" class="no-external-icon">
+<div class="listing-date">
+Oct 23, 2026
+</div>
+<div class="listing-author">
+Preston Sorenson
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="7" data-categories="c29pbCUyMGNhcmJvbiUyQ01NUlYlMkNjYXJib24lMjBtYXJrZXRzJTJDc29pbCUyMG1lYXN1cmVtZW50" data-listing-date-sort="1792296000000" data-listing-file-modified-sort="1796400729366" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1559">
+<div class="thumbnail"><a href="./posts/soc-vs-sic/soc-vs-sic-post.html" class="no-external-icon">
+
+<img loading="lazy" src="./posts/soc-vs-sic/sk_calcareous_soils.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/soc-vs-sic/soc-vs-sic-post.html" class="no-external-icon">SOC, SIC, and Total Carbon: Measuring the Major Types of Soil Carbon</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGNhcmJvbg=='); return false;">soil carbon</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('TU1SVg=='); return false;">MMRV</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2FyYm9uJTIwbWFya2V0cw=='); return false;">carbon markets</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMG1lYXN1cmVtZW50'); return false;">soil measurement</div>
+
+</div>
+<div class="listing-description">
+<a href="./posts/soc-vs-sic/soc-vs-sic-post.html" class="no-external-icon">
+<p>Soil carbon can be found in organic and inorganic forms. Tracking total carbon instead of soil organic carbon can make detecting changes difficult, especially on calcareous soils.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/soc-vs-sic/soc-vs-sic-post.html" class="no-external-icon">
+<div class="listing-date">
+Oct 18, 2026
+</div>
+<div class="listing-author">
+Preston Sorenson
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="8" data-categories="c29pbCUyMG1hcHBpbmclMkNwcmVkaWN0aXZlJTIwc29pbCUyMG1hcHBpbmclMkNzb2lsJTIwZGF0YSUyQ2NvbW1lbnRhcnk=" data-listing-date-sort="1791691200000" data-listing-file-modified-sort="1796400729369" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1779">
+<div class="thumbnail"><a href="./posts/soil-landscape-grids-review/soil-grids-post.html" class="no-external-icon">
+
+<img loading="lazy" src="./posts/soil-landscape-grids-review/contour_artifact.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/soil-landscape-grids-review/soil-grids-post.html" class="no-external-icon">The Soil Landscape Grids of Canada (100 m): A Preliminary Product That Is Not Yet Ready for Use</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMG1hcHBpbmc='); return false;">soil mapping</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cHJlZGljdGl2ZSUyMHNvaWwlMjBtYXBwaW5n'); return false;">predictive soil mapping</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGRhdGE='); return false;">soil data</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y29tbWVudGFyeQ=='); return false;">commentary</div>
+
+</div>
+<div class="listing-description">
+<a href="./posts/soil-landscape-grids-review/soil-grids-post.html" class="no-external-icon">
+<p>An assessment of the 100 m Soil Landscape Grids of Canada (version dated 2026-02-11): the reported accuracy rests on out-of-bag error that overstates real performance, independent validation is weak, and covariate choices produce systematic artifacts. A preliminary product, not yet suitable for carbon accounting, modelling, or decision making.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/soil-landscape-grids-review/soil-grids-post.html" class="no-external-icon">
+<div class="listing-date">
+Oct 11, 2026
+</div>
+<div class="listing-author">
+Preston Sorenson
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="9" data-categories="Y2FyYm9uJTIwbWFya2V0cyUyQ01NUlYlMkNzb2lsJTIwY2FyYm9uJTJDc29pbCUyMG1vbml0b3JpbmclMkNjbGltYXRlJTIwdmFyaWFiaWxpdHk=" data-listing-date-sort="1789876800000" data-listing-file-modified-sort="1796400729369" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="539">
+<div class="thumbnail"><a href="./posts/som-climate-cycles/index.html" class="no-external-icon">
+
+<img loading="lazy" src="./posts/som-climate-cycles/som_precipitation.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/som-climate-cycles/index.html" class="no-external-icon">Soil Carbon Tracks the Rain: A Caution for Carbon Monitoring</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2FyYm9uJTIwbWFya2V0cw=='); return false;">carbon markets</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('TU1SVg=='); return false;">MMRV</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGNhcmJvbg=='); return false;">soil carbon</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMG1vbml0b3Jpbmc='); return false;">soil monitoring</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2xpbWF0ZSUyMHZhcmlhYmlsaXR5'); return false;">climate variability</div>
+
+</div>
+<div class="listing-description">
+<a href="./posts/som-climate-cycles/index.html" class="no-external-icon">
+<p>Nearly a decade of soil data from one Saskatchewan farm shows soil organic matter rising and falling with rainfall, a short-term swing that soil carbon monitoring has to account for.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/som-climate-cycles/index.html" class="no-external-icon">
+<div class="listing-date">
+Sep 20, 2026
+</div>
+<div class="listing-author">
+Preston Sorenson
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="10" data-categories="Y2FyYm9uJTIwbWFya2V0cyUyQ3NvaWwlMjBjYXJib24lMkNuby10aWxsJTJDcHJvY2VzcyUyMG1vZGVsbGluZyUyQ01NUlY=" data-listing-date-sort="1789876800000" data-listing-file-modified-sort="1796400729339" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="679">
+<div class="thumbnail"><a href="./posts/notill-carbon-sequestration/index.html" class="no-external-icon">
+
+<img loading="lazy" src="./posts/notill-carbon-sequestration/soc_trajectory.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/notill-carbon-sequestration/index.html" class="no-external-icon">How Much Carbon Can No-Till Still Sequester? A Saskatchewan Forecast to 2100</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2FyYm9uJTIwbWFya2V0cw=='); return false;">carbon markets</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGNhcmJvbg=='); return false;">soil carbon</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('bm8tdGlsbA=='); return false;">no-till</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cHJvY2VzcyUyMG1vZGVsbGluZw=='); return false;">process modelling</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('TU1SVg=='); return false;">MMRV</div>
+
+</div>
+<div class="listing-description">
+<a href="./posts/notill-carbon-sequestration/index.html" class="no-external-icon">
+<p>Linking predictive soil maps to a process-based carbon model to estimate what no-till has already sequestered across Saskatchewan and how much room is left as the climate warms.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/notill-carbon-sequestration/index.html" class="no-external-icon">
+<div class="listing-date">
+Sep 20, 2026
+</div>
+<div class="listing-author">
+Preston Sorenson
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="11" data-categories="Y2xpbWF0ZSUyMHJpc2slMkNjYW5vbGElMkNjcm9wJTIweWllbGQlMkNjbGltYXRlJTIwc2NlbmFyaW9zJTJDcHJlZGljdGl2ZSUyMG1vZGVsbGluZw==" data-listing-date-sort="1789790400000" data-listing-file-modified-sort="1796400729327" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="679">
+<div class="thumbnail"><a href="./posts/canola-climate-scenarios/canola-climate-post.html" class="no-external-icon">
+
+<img loading="lazy" src="./posts/canola-climate-scenarios/canola_climate_scenarios.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/canola-climate-scenarios/canola-climate-post.html" class="no-external-icon">Canola Yields in a Warming Climate: A Scenario Map for Saskatchewan</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2xpbWF0ZSUyMHJpc2s='); return false;">climate risk</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2Fub2xh'); return false;">canola</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y3JvcCUyMHlpZWxk'); return false;">crop yield</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2xpbWF0ZSUyMHNjZW5hcmlvcw=='); return false;">climate scenarios</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cHJlZGljdGl2ZSUyMG1vZGVsbGluZw=='); return false;">predictive modelling</div>
+
+</div>
+<div class="listing-description">
+<a href="./posts/canola-climate-scenarios/canola-climate-post.html" class="no-external-icon">
+<p>Combining 26 climate models with predictive soil mapping to forecast Saskatchewan canola yields to 2100.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/canola-climate-scenarios/canola-climate-post.html" class="no-external-icon">
+<div class="listing-date">
+Sep 19, 2026
+</div>
+<div class="listing-author">
+Preston Sorenson
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="12" data-categories="c29pbCUyMGNhcmJvbiUyQ3ByZWRpY3RpdmUlMjBzb2lsJTIwbWFwcGluZyUyQ2Nyb3AlMjB5aWVsZCUyQ3JlbW90ZSUyMHNlbnNpbmc=" data-listing-date-sort="1789704000000" data-listing-file-modified-sort="1796400729357" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="522">
+<div class="thumbnail"><a href="./posts/soc-crop-yields/index.html" class="no-external-icon">
+
+<img loading="lazy" src="./posts/soc-crop-yields/soc_map_saskatchewan.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/soc-crop-yields/index.html" class="no-external-icon">What Soil Organic Carbon Is Worth to Prairie Crop Yields</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGNhcmJvbg=='); return false;">soil carbon</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cHJlZGljdGl2ZSUyMHNvaWwlMjBtYXBwaW5n'); return false;">predictive soil mapping</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y3JvcCUyMHlpZWxk'); return false;">crop yield</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cmVtb3RlJTIwc2Vuc2luZw=='); return false;">remote sensing</div>
+
+</div>
+<div class="listing-description">
+<a href="./posts/soc-crop-yields/index.html" class="no-external-icon">
+<p>Mapping soil organic carbon across Saskatchewan and linking it to millions of yield records shows what a one percent gain in SOC is worth to farmers and where it has the most benefit.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/soc-crop-yields/index.html" class="no-external-icon">
+<div class="listing-date">
+Sep 18, 2026
+</div>
+<div class="listing-author">
+Preston Sorenson
+</div>
+</a>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/krotovina\.ca");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

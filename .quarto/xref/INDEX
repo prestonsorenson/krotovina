@@ -10,5 +10,47 @@
   },
   "contact.qmd": {
     "contact.html": "73aa19ef"
+  },
+  "posts/soc-crop-yields/index.qmd": {
+    "index.html": "03e7401e"
+  },
+  "blog.qmd": {
+    "blog.html": "bd9cdd13"
+  },
+  "posts/canola-climate-scenarios/canola-climate-post.qmd": {
+    "canola-climate-post.html": "cc7e3be2"
+  },
+  "posts/som-climate-cycles/index.qmd": {
+    "index.html": "f9ffd6bf"
+  },
+  "posts/notill-carbon-sequestration/index.qmd": {
+    "index.html": "b596b693"
+  },
+  "posts/soil-landscape-grids-review/soil-grids-post.qmd": {
+    "soil-grids-post.html": "b16312b0"
+  },
+  "posts/soc-vs-sic/soc-vs-sic-post.qmd": {
+    "soc-vs-sic-post.html": "db4bf676"
+  },
+  "posts/detecting-soil-carbon-change/detecting-soil-carbon-change.qmd": {
+    "detecting-soil-carbon-change.html": "526b1905"
+  },
+  "posts/canola-seeding-dates/index.qmd": {
+    "index.html": "694e0882"
+  },
+  "posts/plume-sampling/index.qmd": {
+    "index.html": "7176249c"
+  },
+  "posts/fixed-depth-vs-esm/index.qmd": {
+    "index.html": "40e4004b"
+  },
+  "posts/sampling-designs/index.qmd": {
+    "index.html": "d45fe36c"
+  },
+  "posts/soil-health-business-case/index.qmd": {
+    "index.html": "d48e45ba"
+  },
+  "posts/parent-material-soc/index.qmd": {
+    "index.html": "16d57743"
   }
 }

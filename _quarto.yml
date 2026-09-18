@@ -5,11 +5,13 @@ project:
 
 website:
   title: "Krotovina Data Insights"
-  site-url: https://yourdomain.com
+  site-url: https://krotovina.ca
   navbar:
     right:
       - text: Services
         href: services.qmd
+      - text: Articles
+        href: blog.qmd
       - text: About
         href: about.qmd
       - text: Contact

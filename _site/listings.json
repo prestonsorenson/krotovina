@@ -1,0 +1,38 @@
+[
+  {
+    "listing": "/blog.html",
+    "items": [
+      "/posts/parent-material-soc/index.html",
+      "/posts/soil-health-business-case/index.html",
+      "/posts/sampling-designs/index.html",
+      "/posts/fixed-depth-vs-esm/index.html",
+      "/posts/plume-sampling/index.html",
+      "/posts/canola-seeding-dates/index.html",
+      "/posts/detecting-soil-carbon-change/detecting-soil-carbon-change.html",
+      "/posts/soc-vs-sic/soc-vs-sic-post.html",
+      "/posts/soil-landscape-grids-review/soil-grids-post.html",
+      "/posts/som-climate-cycles/index.html",
+      "/posts/notill-carbon-sequestration/index.html",
+      "/posts/canola-climate-scenarios/canola-climate-post.html",
+      "/posts/soc-crop-yields/index.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/posts/parent-material-soc/index.html",
+      "/posts/soil-health-business-case/index.html",
+      "/posts/sampling-designs/index.html",
+      "/posts/fixed-depth-vs-esm/index.html",
+      "/posts/plume-sampling/index.html",
+      "/posts/canola-seeding-dates/index.html",
+      "/posts/detecting-soil-carbon-change/detecting-soil-carbon-change.html",
+      "/posts/soc-vs-sic/soc-vs-sic-post.html",
+      "/posts/soil-landscape-grids-review/soil-grids-post.html",
+      "/posts/som-climate-cycles/index.html",
+      "/posts/notill-carbon-sequestration/index.html",
+      "/posts/canola-climate-scenarios/canola-climate-post.html",
+      "/posts/soc-crop-yields/index.html"
+    ]
+  }
+]

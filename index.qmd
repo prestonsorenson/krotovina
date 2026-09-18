@@ -2,6 +2,13 @@
 title: ""
 page-layout: full
 toc: false
+listing:
+  - id: recent-posts
+    contents: posts
+    type: default
+    max-items: 3
+    sort: "date desc"
+    fields: [date, title, description]
 ---
 
 ::: {.text-center style="margin-top: 4rem; margin-bottom: 3rem;"}
@@ -10,3 +17,10 @@ toc: false
 Quantitative soil, carbon, and environmental analysis for carbon
 markets, climate risk, and agricultural sustainability.
 :::
+
+## Recent articles
+
+:::{#recent-posts}
+:::
+
+[See all articles &rarr;](blog.qmd)

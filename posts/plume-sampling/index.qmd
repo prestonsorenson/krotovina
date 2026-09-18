@@ -1,0 +1,75 @@
+---
+title: "How Many Samples Does It Take to Map a Contaminated Soil Plume Accurately?"
+author: "Preston Sorenson"
+date: "2026-11-09"
+categories: [contaminated sites, soil data, soil measurement]
+description: "A Monte Carlo study of 90,000 simulated contaminant plumes shows how sampling intensity drives the accuracy of plume volume estimates, and why most site assessments should plan for hundreds of samples, not dozens."
+keywords: [contaminated sites, soil contamination, plume delineation, sampling design, Monte Carlo simulation, site assessment, remediation, petroleum hydrocarbons, sampling intensity]
+image: plume_sparse.png
+---
+
+Every contaminated site assessment rests on a sampling plan, and every sampling plan involves a trade-off. Each sample costs money, but a plume mapped from too few samples leads to remediating the wrong volume of soil: digging up clean soil that didn't need to move, or leaving contamination behind. A review by the Government of Alberta found that 28% of contaminated site assessments failed regulatory audits (Polet and Powter 2012).
+
+A few years ago, I set out to quantify that trade-off. How accurately can a soil contaminant plume be mapped from a given number of samples, and what number of samples minimizes total project cost? This article summarizes that work, published in the *Canadian Journal of Soil Science* (Sorenson, McCormick, and Dyck 2019), with new interactive visualizations.
+
+## The approach
+
+Real sites rarely have enough data to know the true extent of a plume, so the study used simulation. Each run of the model:
+
+1. Generated a random three-dimensional contaminant plume from randomly placed hotspots, with concentrations above the 1,300 ppm Alberta Tier 1 guideline for F3 petroleum hydrocarbons in fine-textured agricultural soil.
+2. Sampled that plume on a regular grid, with spacing from 10% to 50% of the site extent on each axis, giving about 25 to 2,800 samples.
+3. Mapped the plume from those samples using a random forest model with spatial distance predictors.
+4. Compared the mapped volume above the guideline with the true volume.
+
+Repeating this 10,000 times at each of nine sampling intensities gave 90,000 simulations, each with a unique plume. Because every plume is different, the results describe what to expect when you don't know the plume's size and shape in advance, which is the usual situation at the start of an assessment.
+
+## What sampling intensity looks like
+
+The plot below shows the same simulated plume, about 9,500 m³, mapped from three sampling grids. Use the buttons to switch between sampling densities. Grey cells are mapped correctly, blue cells are contamination the map missed, red cells are clean soil mapped as contaminated, and black diamonds are sample locations. The plot can be rotated and zoomed. This plume was chosen because its errors are close to the study's averages, so it's a typical case rather than an unusually easy or hard one.
+
+<iframe src="plume_comparison.html" width="100%" height="600" style="border:none;"></iframe>
+
+| Samples | Volume error | Volume in the wrong place | Missed contamination | Clean soil mapped as contaminated |
+|---|---|---|---|---|
+| 64 | 20% | 36% | 786 m³ | 2,649 m³ |
+| 343 | 13% | 21% | 361 m³ | 1,597 m³ |
+| 1,331 | 7% | 11% | 196 m³ | 854 m³ |
+
+Three things stand out. First, the volume error understates how wrong the map is. With 64 samples, the total volume is off by 20%, but more than a third of the plume is in the wrong place, because over- and under-prediction partly cancel out. A map can get roughly the right volume and still direct excavation to the wrong areas. Second, most of the error here is clean soil mapped as contaminated, which translates directly into unnecessary excavation and disposal. Third, the errors are concentrated at the edges of the plume, not spread evenly through it. That is an argument for adding samples where the boundary is uncertain, rather than only tightening the grid everywhere.
+
+## Accuracy across 90,000 plumes
+
+Across all simulations, average error in plume volume fell from 57% with about 25 samples to 5% with about 2,800. The spread matters as much as the average: with about 25 samples, the 90th percentile error was 100%, meaning one plume in ten was mapped with an error as large as the plume itself. The study's conclusion was that collecting fewer than 25 samples gives low confidence in plume characterization.
+
+The spread reflects the plumes themselves. Large, uniform plumes can be mapped well with relatively few samples, while small, patchy plumes need many more. In an earlier test run while preparing this article, a large, uniform plume was mapped to within a few percent with only 64 samples. The difficulty is that you rarely know in advance which kind of plume a site has.
+
+## The economics: how many samples is optimal?
+
+Collecting more samples costs more, but so does remediating the wrong volume of soil. The study found the number of samples that minimizes the combined cost, assuming $120 per cubic metre for over- or under-remediation (the average remediation cost reported by Alberta's Orphan Well Association at the time).
+
+The optimal number depends on plume size and the cost per sample. In the study, conventional laboratory analysis was priced at \$50 to \$100 per sample. The table below uses the midpoint, \$75 per sample.
+
+| Plume volume | Optimal number of samples | Total cost |
+|---|---|---|
+| 100 m³ | 30 | $7,309 |
+| 1,000 m³ | 148 | $35,334 |
+| 10,000 m³ | 718 | $170,812 |
+
+Based on this analysis, the cost-optimal number of samples for a moderately sized plume is in the hundreds.
+
+These costs reflect prices at the time of the study and exclude field collection costs. The pattern, not the specific dollar values, is the main point.
+
+## Limitations
+
+- **Simulated plumes.** The results come from simulation and have not yet been validated against field data. Real plumes have structure, such as preferential flow paths and soil layering, that random simulations don't capture.
+- **One connected plume of known location.** The study did not address finding a small plume at an unknown location within a larger area, or sites with several disconnected plumes. Both would likely require more samples.
+- **Simplified geometry.** Depth was simulated at the same scale as horizontal distance and rescaled for display. Real assessments should account for differences in horizontal and vertical variability.
+- **2019 prices.** Laboratory and remediation costs have changed since the study.
+
+## The takeaway
+
+Without prior knowledge of a plume's size and shape, practitioners should expect to need hundreds of samples, not dozens, to characterize it reliably. Too few samples doesn't just add uncertainty to the volume estimate; it puts excavation in the wrong places.
+
+---
+
+*Source: Sorenson, P.T., McCormick, S., and Dyck, M. (2019). Soil contamination sampling intensity: determining accuracy and confidence using a Monte Carlo simulation. Canadian Journal of Soil Science, 99, 254–261. [https://doi.org/10.1139/cjss-2019-0001](https://doi.org/10.1139/cjss-2019-0001). Licensed CC BY 4.0. The interactive plots were generated for this article following the published method.*
