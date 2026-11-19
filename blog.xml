@@ -10,7 +10,724 @@
 <atom:link href="https://yourdomain.com/blog.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.18</generator>
-<lastBuildDate>Fri, 13 Nov 2026 05:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 19 Nov 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Where to Collect Soil Samples? Key Considerations When Designing a Soil Sampling Campaign</title>
+  <link>https://yourdomain.com/posts/sampling-designs/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Dan Pennock taught the first soil science class I took, and he is the reason I went into soil science. His 2004 paper, <a href="https://doi.org/10.4141/S03-039"><em>Designing field studies in soil science</em></a>, makes a point that I still think is essential before any soil sampling project: when choosing a sampling design, you need a clear definition of the population you want to make inferences about. This article starts with the framework from that paper, then looks at how predictive soil mapping has developed its own sampling designs, and finishes with a comparison of three of those designs on a Saskatchewan farm.</p>
+<section id="what-kind-of-study-is-it" class="level2">
+<h2 class="anchored" data-anchor-id="what-kind-of-study-is-it">What kind of study is it?</h2>
+<p>Pennock’s paper classifies field research in soil science by who initiates it and what the project is for, and links each category to an appropriate sampling strategy. His Table 1 lists ten categories. The table below summarizes them in my own words.</p>
+<div id="tbl-pennock" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-pennock-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: Categories of field research in soil science and their sampling strategies, summarized from Pennock (2004), Table 1.
+</figcaption>
+<div aria-describedby="tbl-pennock-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Initiator</th>
+<th>Category</th>
+<th>Sampling strategy</th>
+<th>What the study is for</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Private sector</td>
+<td>Contaminant survey</td>
+<td>Judgment</td>
+<td>Finding the type, extent and severity of contamination, often under regulatory requirements</td>
+</tr>
+<tr class="even">
+<td>Public sector</td>
+<td>Soil survey</td>
+<td>Judgment</td>
+<td>Mapping soil classes and describing typical profiles</td>
+</tr>
+<tr class="odd">
+<td>Public sector</td>
+<td>Monitoring</td>
+<td>Judgment and probability</td>
+<td>Tracking the status and trends of soil and other natural resources</td>
+</tr>
+<tr class="even">
+<td>Researcher</td>
+<td>Pedological or soil geomorphic</td>
+<td>Judgment</td>
+<td>Reconstructing how soils and landforms developed from detailed profile descriptions</td>
+</tr>
+<tr class="odd">
+<td>Researcher</td>
+<td>Geostatistical or pedometric</td>
+<td>Model-based</td>
+<td>Treating a soil property as a random process to estimate spatial structure and predict at unsampled locations</td>
+</tr>
+<tr class="even">
+<td>Researcher</td>
+<td>Perturbation</td>
+<td>Design-based (probability)</td>
+<td>Measuring the effect of a distinct event such as flooding or forest harvest</td>
+</tr>
+<tr class="odd">
+<td>Researcher</td>
+<td>Pattern</td>
+<td>Design-based (probability)</td>
+<td>Describing spatial or temporal patterns and generating hypotheses from them</td>
+</tr>
+<tr class="even">
+<td>Researcher</td>
+<td>Model support</td>
+<td>Judgment, model-based or design-based</td>
+<td>Estimating model parameters, building functions such as pedotransfer functions, or testing model output</td>
+</tr>
+<tr class="odd">
+<td>Researcher</td>
+<td>Comparative mensurative</td>
+<td>Design-based (probability)</td>
+<td>Testing differences between classes the researcher cannot assign, such as slope positions or soil textures</td>
+</tr>
+<tr class="even">
+<td>Researcher</td>
+<td>Manipulative</td>
+<td>Design-based (probability)</td>
+<td>Testing treatments the researcher imposes, such as fertilizer rates</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Three sampling strategies run through the table.</p>
+<p><strong>Judgment sampling</strong> places samples where the sampler’s knowledge says they should go: a consultant sampling where site history suggests contamination, or a soil surveyor choosing a modal profile. Done by an experienced person it can be very efficient, and it can target key soil populations. It cannot provide a measure of how accurate its estimates are, so it does not support design-based statistical inference.</p>
+<p><strong>Design-based (probability) sampling</strong> treats the soil as fixed at the time of sampling and puts the randomness in the selection of sample locations. Simple random, stratified random and systematic designs fall in this group. Because every location has a known chance of selection, the design itself justifies the statistical inference, including confidence intervals for means and totals.</p>
+<p><strong>Model-based sampling</strong> treats the soil property as one realization of a random process and puts the randomness in the model. Sample locations do not need to be random, because the inference comes from the model rather than the design. Geostatistics is the classic example.</p>
+<p>Pennock, drawing on <a href="https://doi.org/10.1016/S0016-7061(97)00072-4">Brus and de Gruijter (1997)</a>, makes this design-based versus model-based distinction, and it matters for anyone sampling soil carbon today. A carbon stock estimate with a confidence interval for a crediting protocol is a design-based question. A map of SOC across a farm is a model-based one. The same set of samples can serve both purposes only if the design was chosen with both in mind.</p>
+<p>Pennock’s practical advice follows from the table. Start with a clear research question, define the population and the elements that make it up, match the sample spacing and extent to the processes involved, and never sample haphazardly. The definition of the population sets the extent of the study, and getting it wrong leads to pseudoreplication or to sampling things that are not part of the population at all.</p>
+</section>
+<section id="sampling-designed-for-mapping" class="level2">
+<h2 class="anchored" data-anchor-id="sampling-designed-for-mapping">Sampling designed for mapping</h2>
+<p>Predictive soil mapping (PSM) has led to sampling designs built specifically for mapping. Modern PSM fits machine learning models, usually random forests or similar, that relate point measurements to covariates such as terrain derivatives and satellite imagery, then predicts soil properties across every pixel. The model learns the relationship between soil and covariates, so what matters most is that the samples cover the range of covariate conditions the model will be asked to predict over.</p>
+<p>That goal led to sampling designs built around covariate space (often called feature space) rather than geographic space:</p>
+<ul>
+<li><strong>Conditioned Latin hypercube sampling (cLHS)</strong> (<a href="https://doi.org/10.1016/j.cageo.2005.12.009">Minasny and McBratney 2006</a>) selects points so that the distribution of each covariate in the sample matches its distribution across the study area. It is the most widely used design for PSM.</li>
+<li><strong>Stratified cLHS</strong>, the approach we used in <a href="https://doi.org/10.3390/land13010114">Sorenson, Kiss and Bedard-Haughn (2024)</a>, divides the landscape into classes, here slope positions from normalized height, and runs cLHS within each class with an equal number of points per class. This guarantees coverage of positions that occupy a small share of the area.</li>
+<li><strong>Feature space coverage sampling (FSCS)</strong> (<a href="https://doi.org/10.1016/j.geoderma.2018.07.036">Brus 2019</a>) clusters the covariate space with k-means and takes the cell nearest each cluster centre as a sample point. Rather than matching the covariate distributions, it spreads points evenly across feature space, which tends to place more points in unusual combinations of covariates.</li>
+</ul>
+<p>Other options exist, including spatial coverage sampling, balanced sampling and covariate-space infill of existing points (<a href="https://dickbrus.github.io/SpatialSamplingwithR/">Brus 2021</a> covers these in detail), but cLHS and FSCS are the most common in PSM practice.</p>
+<p>These methods are optimized for building a good map, not for design-unbiased estimates of means or totals. That is not a weakness for mapping, but it means a cLHS or FSCS sample on its own does not give the kind of confidence interval that probability sampling gives.</p>
+<p>In the 2024 paper we compared cLHS and stratified cLHS on a 4,702 ha Saskatchewan farm. Stratified cLHS reached the same SOC stock error with fewer points, and the economic optimum was about 0.04 points per hectare for stratified cLHS against 0.1 for conventional cLHS. The likely reason was better coverage of depressions, which hold the most carbon in prairie landscapes. We did not test FSCS, because running it 100 times at each sampling density was not feasible with the computational resources we had. The rest of this article compares all three designs on the same farm, with a single draw of each and R code.</p>
+</section>
+<section id="study-area-and-covariates" class="level2">
+<h2 class="anchored" data-anchor-id="study-area-and-covariates">Study area and covariates</h2>
+<p>The test area is a 2 km by 2 km window (about 400 ha) on the same farm used in the 2024 paper, with 21 terrain covariates derived from a 5 m LiDAR DEM: slope, curvatures, flow accumulation, wetness indices, multiresolution flatness indices, normalized height, slope height, valley depth, and related derivatives. Aspect and a categorical landform layer were excluded, and two flow-accumulation layers were log-transformed because of their extreme skew. Covariates correlated above |r| = 0.9 with another covariate were removed.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">library</span>(terra)</span>
+<span id="cb1-2"></span>
+<span id="cb1-3">files <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">list.files</span>(cov_dir, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">pattern =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">\\</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">.tif$"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">full.names =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">TRUE</span>)</span>
+<span id="cb1-4">files <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> files[<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">!</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">basename</span>(files) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">%in%</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">c</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"aspect.tif"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"TPI_Landforms.tif"</span>)]</span>
+<span id="cb1-5"></span>
+<span id="cb1-6">read_align <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">function</span>(f) {</span>
+<span id="cb1-7">  r <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">rast</span>(f)</span>
+<span id="cb1-8">  base <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> tools<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">file_path_sans_ext</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">basename</span>(f))</span>
+<span id="cb1-9">  <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">if</span> (base <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">%in%</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">c</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"SCA"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"MFD_catch"</span>)) r <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">log10</span>(r <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>)   <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># skewed flow accumulation</span></span>
+<span id="cb1-10">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">names</span>(r) <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> base</span>
+<span id="cb1-11">  r <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">crop</span>(r, template, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">snap =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"out"</span>)</span>
+<span id="cb1-12">  <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">if</span> (<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">!</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">compareGeom</span>(r, template, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">stopOnError =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">FALSE</span>)) r <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">project</span>(r, template)</span>
+<span id="cb1-13">  r</span>
+<span id="cb1-14">}</span>
+<span id="cb1-15">cov <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">rast</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">lapply</span>(files, read_align))</span>
+<span id="cb1-16">df  <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">as.data.frame</span>(cov, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">xy =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">TRUE</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">na.rm =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">TRUE</span>)</span>
+<span id="cb1-17"></span>
+<span id="cb1-18"><span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># Drop the later of each pair of covariates with |r| &gt; 0.9</span></span>
+<span id="cb1-19">covnames <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">setdiff</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">names</span>(df), <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">c</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"x"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"y"</span>))</span>
+<span id="cb1-20">cm <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">abs</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">cor</span>(df[, covnames])); cm[<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">upper.tri</span>(cm, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">diag =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">TRUE</span>)] <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span></span>
+<span id="cb1-21">keep <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> covnames[<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">!</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">apply</span>(cm <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">&gt;</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.9</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, any)]</span></code></pre></div></div>
+</div>
+</section>
+<section id="how-many-samples" class="level2">
+<h2 class="anchored" data-anchor-id="how-many-samples">How many samples?</h2>
+<p>Before comparing designs, we need a sample size. I used the Jensen-Shannon divergence approach of <a href="https://doi.org/10.1016/j.geoderma.2023.116553">Saurette et al.&nbsp;(2023)</a>, which asks how many cLHS points are needed before the sample’s covariate distributions stop getting meaningfully closer to the population’s. Dan Saurette’s <a href="https://github.com/newdale/opendsm">opendsm</a> package implements this through <code>clhs_min()</code>. The figure below shows a simplified version of this approach that I wrote to illustrate the logic: draw cLHS samples of increasing size, compute the mean divergence between sample and population across covariates, fit an exponential decay, and take the size at which the curve reaches 95% of its total decline.</p>
+<div id="fig-jsd" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-jsd-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://yourdomain.com/posts/sampling-designs/jsd_sample_size.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-jsd-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Mean Jensen-Shannon divergence between cLHS samples and the population, by sample size. The dashed line marks where the fitted curve reaches 95% of its decline.
+</figcaption>
+</figure>
+</div>
+<p>Divergence drops steeply up to about 50 points and is nearly flat by 100 (Figure&nbsp;1). The 95% point fell at roughly 53 samples, about 0.13 points per hectare. That is higher than the economic optimum from the 2024 paper, which is expected for a small area: a model needs a minimum number of points to characterize the covariate space regardless of how many hectares it covers. Two caveats apply. The 95% threshold is relative to the curve’s own floor, not an absolute standard, and the binning and threshold in my simplified version are my choices, so <code>clhs_min()</code> is the version to cite.</p>
+</section>
+<section id="running-the-designs" class="level2">
+<h2 class="anchored" data-anchor-id="running-the-designs">Running the designs</h2>
+<p>All three designs used the same sample size.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1">n <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">53</span>   <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># from the divergence analysis above</span></span>
+<span id="cb2-2"></span>
+<span id="cb2-3"><span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># 1. Conventional cLHS</span></span>
+<span id="cb2-4">s_clhs <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> cand[<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">clhs</span>(cand[, keep], <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">size =</span> n, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">iter =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10000</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">progress =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">FALSE</span>), ]</span>
+<span id="cb2-5"></span>
+<span id="cb2-6"><span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># 2. Stratified cLHS: equal points in five normalized height classes</span></span>
+<span id="cb2-7">cand<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>slope_pos <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">cut</span>(cand<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>Norm_Height, <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">c</span>(<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">Inf</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.2</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.4</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.6</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.8</span>, <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">Inf</span>),</span>
+<span id="cb2-8">                      <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">labels =</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">c</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Depression"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Lower"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Mid"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Upper"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Crest"</span>))</span>
+<span id="cb2-9">s_strat <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">do.call</span>(rbind, <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">lapply</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">split</span>(cand, cand<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>slope_pos), <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">function</span>(d)</span>
+<span id="cb2-10">  d[<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">clhs</span>(d[, keep], <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">size =</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">min</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">ceiling</span>(n <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>), <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">nrow</span>(d)), <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">iter =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10000</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">progress =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">FALSE</span>), ]))</span>
+<span id="cb2-11"></span>
+<span id="cb2-12"><span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># 3. FSCS: k-means on principal components, nearest cell to each centre</span></span>
+<span id="cb2-13">Z   <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">scale</span>(df[, keep])</span>
+<span id="cb2-14">pca <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">prcomp</span>(Z, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">center =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">FALSE</span>)</span>
+<span id="cb2-15">npc <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">which</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">cumsum</span>(pca<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>sdev<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">^</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">sum</span>(pca<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>sdev<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">^</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">&gt;=</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.9</span>)[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>]</span>
+<span id="cb2-16">pcs <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> pca<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>x[, <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">seq_len</span>(npc)]</span>
+<span id="cb2-17">km  <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">kmeans</span>(pcs, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">centers =</span> n, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">iter.max =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">nstart =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span>)</span>
+<span id="cb2-18">idx <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">sapply</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">seq_len</span>(n), <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">function</span>(i) {</span>
+<span id="cb2-19">  m <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">which</span>(km<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>cluster <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">==</span> i)</span>
+<span id="cb2-20">  m[<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">which.min</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">colSums</span>((<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">t</span>(pcs[m, , <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">drop =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">FALSE</span>]) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> km<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>centers[i, ])<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">^</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>))]</span>
+<span id="cb2-21">})</span>
+<span id="cb2-22">s_fscs <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> df[idx, ]</span></code></pre></div></div>
+</div>
+<p>Two implementation notes. The FSCS code above uses standard k-means, while <a href="https://dickbrus.github.io/SpatialSamplingwithR/">Brus (2021)</a> recommends k-means++ initialization for small samples; <code>ClusterR::KMeans_rcpp()</code> provides it. In my own runs I also clipped the standardized covariates at the 1st and 99th percentiles before clustering, which is not part of standard FSCS and pulls the design slightly away from the extremes of feature space.</p>
+</section>
+<section id="results" class="level2">
+<h2 class="anchored" data-anchor-id="results">Results</h2>
+<section id="where-the-points-land" class="level3">
+<h3 class="anchored" data-anchor-id="where-the-points-land">Where the points land</h3>
+<div id="fig-maps" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-maps-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://yourdomain.com/posts/sampling-designs/design_maps.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-maps-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Sample locations for each design over a hillshade of the 5 m LiDAR DEM (vertical exaggeration ×3).
+</figcaption>
+</figure>
+</div>
+<p>The hillshade (Figure&nbsp;2) shows the hummocky till landscape, with knolls and closed depressions throughout, along with a north-south road on the left, an east-west road across the middle, and a rail or road grade running diagonally at the top right. All three designs spread points across the window, but all three also place points on or beside roads. Stratified cLHS places the most points along the left road, which makes sense once you look at normalized height: the road crown and its ditches fall in the crest and depression classes, which equal allocation deliberately fills.</p>
+</section>
+<section id="coverage-of-feature-space" class="level3">
+<h3 class="anchored" data-anchor-id="coverage-of-feature-space">Coverage of feature space</h3>
+<div id="fig-pc" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-pc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://yourdomain.com/posts/sampling-designs/design_pc_space.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Sample points (red) plotted on the first two principal components of the covariates, with the population in grey.
+</figcaption>
+</figure>
+</div>
+<p>All three designs cover the dense core of feature space (Figure&nbsp;3). FSCS spreads points a little more evenly toward the edges, as expected from a design that minimizes distance to the nearest sample point in feature space. With about 53 points and a fairly compact feature space, the differences between designs are modest.</p>
+</section>
+<section id="coverage-of-slope-positions" class="level3">
+<h3 class="anchored" data-anchor-id="coverage-of-slope-positions">Coverage of slope positions</h3>
+<div id="fig-nh-map" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-nh-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://yourdomain.com/posts/sampling-designs/design_normheight_map.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-nh-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: Sample points classified by normalized height for each design.
+</figcaption>
+</figure>
+</div>
+<div id="fig-nh-share" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-nh-share-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://yourdomain.com/posts/sampling-designs/design_normheight_share.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-nh-share-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5: Share of sample points in each normalized height class compared with the share of area.
+</figcaption>
+</figure>
+</div>
+<p>The slope position comparison shows the clearest difference (Figure&nbsp;4, Figure&nbsp;5):</p>
+<ul>
+<li><strong>cLHS</strong> tracks the area shares closely, within a few percentage points in every class. That is what it is designed to do.</li>
+<li><strong>FSCS</strong> is also close to the area shares, with somewhat more points in depressions and crests and fewer in lower slopes.</li>
+<li><strong>Stratified cLHS</strong> places exactly 20% of points in each class by construction. The largest effect is on crests, which cover about 7% of the area but receive 20% of the points. Depressions, at about 15% of the area, receive only a modest increase.</li>
+</ul>
+<p>That last result is worth dwelling on. Equal allocation helps whichever class is rarest. In the 2024 paper, the benefit of stratification came from better depression predictions, because depressions hold the most SOC. In this window, depressions are not the rarest class, so equal allocation mostly adds crest points.</p>
+</section>
+</section>
+<section id="define-the-population-first" class="level2">
+<h2 class="anchored" data-anchor-id="define-the-population-first">Define the population first</h2>
+<p>The roads in Figure&nbsp;2 are the practical lesson here, and they come straight back to Pennock’s advice to define the population first. None of these designs knows that a road ditch is not part of the population of cropped soil you want to map. If the sampling frame includes roads, ditches, yard sites, and field edges, the designs will sample them, and designs that seek out unusual covariate combinations or rare terrain classes will sample them more often.</p>
+<p>The fix is to define the sampling frame before choosing a design: restrict it to cropped land (the AAFC Annual Crop Inventory or digitized field boundaries work), remove roads and water, and apply a negative buffer of 10 to 20 m to drop headlands, fence lines, and ditches. This applies equally to all three designs.</p>
+<p>In this window stratified cLHS placed the most points on the road, but in practice I have found FSCS tends to be particularly sensitive, as by design it seeks to sample the entire covariate space equally, so masking non-target locations before applying FSCS is essential.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1">crop_mask <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">project</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">rast</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"cropland_mask.tif"</span>), template, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">method =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"near"</span>)</span>
+<span id="cb3-2">frame     <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">mask</span>(<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">!</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">is.na</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">sum</span>(cov)), crop_mask)</span>
+<span id="cb3-3">frame     <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">classify</span>(frame, <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">cbind</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">NA</span>))</span>
+<span id="cb3-4"></span>
+<span id="cb3-5"><span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># Negative buffer: drop cells within 15 m of the frame boundary</span></span>
+<span id="cb3-6">outside   <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">classify</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">is.na</span>(frame), <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">cbind</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">NA</span>))</span>
+<span id="cb3-7">frame     <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">mask</span>(frame, <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">buffer</span>(outside, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">15</span>), <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">maskvalues =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">TRUE</span>)</span>
+<span id="cb3-8">cov       <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">mask</span>(cov, frame)</span></code></pre></div></div>
+</div>
+</section>
+<section id="limitations" class="level2">
+<h2 class="anchored" data-anchor-id="limitations">Limitations</h2>
+<ul>
+<li><strong>This is a single draw of each design in one 400 ha window.</strong> With about 53 points, one point is roughly 2 percentage points of a design’s share, so the cLHS and FSCS deviations from area shares are within the range a single draw can produce. Repeating each design 50 to 100 times would show which differences are consistent. The stratified cLHS result is fixed by design and does not have this problem.</li>
+<li><strong>The comparison shows where points go, not how well each design maps SOC.</strong> Without soil data at these points, this article cannot say which design produces the most accurate map or stock estimate. The 2024 paper addressed that question for cLHS and stratified cLHS; <a href="https://doi.org/10.1016/j.geoderma.2020.114366">Ma et al.&nbsp;(2020)</a> and <a href="https://doi.org/10.1016/j.geoderma.2019.113913">Wadoux et al.&nbsp;(2019)</a> compare FSCS and cLHS for mapping accuracy.</li>
+<li><strong>No sampling frame mask was applied,</strong> so roads and field edges are included in the results above.</li>
+<li><strong>The covariates are terrain only.</strong> Adding remote sensing covariates would change the feature space and likely the designs’ behaviour.</li>
+<li><strong>These are model-based designs.</strong> cLHS and FSCS support building a predictive map. They do not provide design-unbiased estimates of a total with a confidence interval, which is what probability sampling (for example, stratified random sampling) provides.</li>
+</ul>
+</section>
+<section id="summary" class="level2">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
+<ul>
+<li>cLHS reproduces the area shares of slope positions closely, so rare positions get few points.</li>
+<li>FSCS spreads points across feature space and gave similar slope position shares to cLHS in this window.</li>
+<li>Stratified cLHS with equal allocation guarantees points in every slope position, so the rare ends of the landscape are always represented, though the extra points go to whichever class is rarest.</li>
+<li>All three designs sampled roads and field edges. Defining the sampling frame first matters more than the choice between designs.</li>
+</ul>
+</section>
+<section id="acknowledgments" class="level2">
+<h2 class="anchored" data-anchor-id="acknowledgments">Acknowledgments</h2>
+<p>Thanks to Hebert Grain Ventures for the soil data used in the 2024 paper, the Government of Saskatchewan and the Water Security Agency for the LiDAR data, and Dan Saurette for the opendsm package.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>soil carbon</category>
+  <category>sampling design</category>
+  <category>predictive soil mapping</category>
+  <category>R</category>
+  <guid>https://yourdomain.com/posts/sampling-designs/</guid>
+  <pubDate>Thu, 19 Nov 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://yourdomain.com/posts/sampling-designs/design_maps.png" medium="image" type="image/png" height="60" width="144"/>
+</item>
 <item>
   <title>Fixed Depth vs Equivalent Soil Mass: Why Soil Carbon Stocks Need a Common Reference Mass</title>
   <dc:creator>Preston Sorenson</dc:creator>

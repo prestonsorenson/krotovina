@@ -2,6 +2,7 @@
   {
     "listing": "/blog.html",
     "items": [
+      "/posts/sampling-designs/index.html",
       "/posts/fixed-depth-vs-esm/index.html",
       "/posts/plume-sampling/index.html",
       "/posts/canola-seeding-dates/index.html",
@@ -17,6 +18,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/sampling-designs/index.html",
       "/posts/fixed-depth-vs-esm/index.html",
       "/posts/plume-sampling/index.html",
       "/posts/canola-seeding-dates/index.html",
