@@ -6,14 +6,253 @@
       version="2.0">
 <channel>
 <title>Krotovina Data Insights</title>
-<link>https://yourdomain.com/blog.html</link>
-<atom:link href="https://yourdomain.com/blog.xml" rel="self" type="application/rss+xml"/>
+<link>https://krotovina.ca/blog.html</link>
+<atom:link href="https://krotovina.ca/blog.xml" rel="self" type="application/rss+xml"/>
 <description></description>
-<generator>quarto-1.10.18</generator>
-<lastBuildDate>Thu, 19 Nov 2026 05:00:00 GMT</lastBuildDate>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Sun, 29 Nov 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Soil Health Under Tight Margins: The Business Case Producers Actually Face</title>
+  <link>https://krotovina.ca/posts/soil-health-business-case/</link>
+  <description><![CDATA[ 
+
+
+
+
+<section id="soil-health-private-goods-and-public-goods" class="level2">
+<h2 class="anchored" data-anchor-id="soil-health-private-goods-and-public-goods">Soil health, private goods and public goods</h2>
+<p>A recent article in <em>npj Sustainable Agriculture</em> by Dr.&nbsp;Kate Congreves argues that agricultural science needs to engage with moral philosophy, and proposes regenerative agriculture as an ethic that grants moral worth to the ecological processes that sustain life (<a href="https://doi.org/10.1038/s44264-025-00071-3">Congreves 2025</a>). It is an important contribution to soil health discussions, and I read it as an aspirational one: a description of how we should value soil.</p>
+<p>This article asks a more practical question. Given the institutions we actually have, what will lead producers to invest in soil health?</p>
+<p>Nobel laureate Dr.&nbsp;Elinor Ostrom’s work on institutions has shaped how I think about this (<a href="https://doi.org/10.2307/j.ctt7s7wm">Ostrom 2005</a>). Her central point is that outcomes follow from the rules people actually operate under, not from the outcomes we would like. Soil health is a useful case because its costs and benefits fall in different places:</p>
+<div id="tbl-quadrant" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-quadrant-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: Who pays for soil health and who benefits.
+</figcaption>
+<div aria-describedby="tbl-quadrant-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th><strong>Private (the producer)</strong></th>
+<th><strong>Public (society)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Costs</strong></td>
+<td>Direct: seed, equipment, extra field passes, sampling, advice. Opportunity: yield drag in transition years, delayed seeding, management time</td>
+<td>Program spending, research, measurement and verification systems</td>
+</tr>
+<tr class="even">
+<td><strong>Benefits</strong></td>
+<td>Yield and yield stability, water-holding capacity, reduced erosion on their own land, input savings, long-term land value</td>
+<td>Carbon sequestration, water quality, reduced downstream sediment and flooding, biodiversity</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The problem sits on the diagonal. Producers carry the private costs, while a large share of the benefits flow to the public, and there are few reliable ways for producers to be paid for those public benefits.</p>
+</section>
+<section id="producers-are-ceos-of-capital-intensive-businesses" class="level2">
+<h2 class="anchored" data-anchor-id="producers-are-ceos-of-capital-intensive-businesses">Producers are CEOs of capital-intensive businesses</h2>
+<p>Prairie grain farms are sophisticated businesses with large investments in land, machinery and inputs. The 2026 Saskatchewan Crop Planning Guide estimates machinery investment of roughly $445 to $568 per cultivated acre, and land values of roughly $3,100 to $3,600 per acre, depending on soil zone (<a href="https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/crops-and-irrigation/crop-guides-publications-and-statistics">Saskatchewan Ministry of Agriculture 2026</a>).</p>
+<p>These businesses are also price takers on both sides of the ledger. They buy fertilizer, fuel, seed and equipment in concentrated input markets, and they sell into highly competitive global commodity markets where Canadian wheat and canola compete on price. Since the settlement of the Prairies, the institutions around producers, from freight rate policies to grain marketing to research priorities, have asked them to produce as much as possible, as cheaply as possible, for export. They have been tremendously successful at it. Producers are doing exactly what those institutions were designed to incentivize.</p>
+<p>Producers are also not simply maximizing average profit. They are managing risk. A farm with debt, land payments and large input bills has to survive its worst year, not just perform well on average. A recent University of Illinois analysis of nitrogen rates for corn shows why this matters (<a href="https://farmdocdaily.illinois.edu/2026/09/conservation-risk-part-4-approaching-the-nitrogen-application-question.html">Coppess et al.&nbsp;2026</a>). Across modelled years, applying more nitrogen than the economic optimum cost between $1 and $26 per acre. Applying less in the wrong year cost close to 11 bushels per acre in one year, a loss of $44 to $55 per acre that falls within the crop insurance deductible and is absorbed by the farmer. The authors conclude that the risk of losing yield outweighs the risk of paying for nitrogen the crop does not use, and they note that crop insurance, lenders and the fertilizer industry all account for that risk.</p>
+<p>Saskatchewan’s own planning guidance reflects the same logic. The Crop Planning Guide budgets each crop for a target yield at the 80th percentile of producer yields, and costs fertilizer at the nutrients the crop would remove at that yield. Official planning, in other words, budgets inputs for a good year.</p>
+</section>
+<section id="programs-that-pay-for-public-goods-are-too-small-and-uncertain" class="level2">
+<h2 class="anchored" data-anchor-id="programs-that-pay-for-public-goods-are-too-small-and-uncertain">Programs that pay for public goods are too small and uncertain</h2>
+<p>Public payment programs for environmental benefits are limited partly because the public appetite to fund them is limited. Cost of living has been Canadians’ top concern through 2026: in April 2026, 59% of Canadians named the high cost of living as a top issue (<a href="https://angusreid.org/carney-one-year-approval-campaign-promises-liberals/">Angus Reid Institute 2026</a>). In 2025, 24.0% of people in Canada lived in a food-insecure household (<a href="https://proof.utoronto.ca/2026/new-data-on-household-food-insecurity-in-2025/">PROOF 2026</a>). In a June 2026 survey, only one in 10 Canadians ranked climate among the country’s top two priorities, down from 21% the year before (<a href="https://www.rbc.com/en/thought-leadership/climate-action/consumer-pulse-check-urgent-action-yes-but-balanced-with-economic-priorities/">RBC Climate Action Institute 2026</a>).</p>
+<p>The programs that do exist are real, but none is built to carry a long-term investment decision:</p>
+<ul>
+<li><strong>On-Farm Climate Action Fund.</strong> A $704.1 million federal fund that cost-shares nitrogen management, cover cropping and rotational grazing, now extended to 2028 (<a href="https://agriculture.canada.ca/en/agricultural-programs-and-services/agricultural-climate-solutions-farm-climate-action-fund-0">AAFC</a>). It pays part of the cost of adoption, not for outcomes, and it is time-limited.</li>
+<li><strong>ALUS.</strong> A community-led program that makes annual per-acre payments for ecosystem services, with over 2,100 farmers in 41 communities (<a href="https://alus.ca/">ALUS</a>). It is a strong model, but it focuses on marginal and ecologically sensitive land rather than soil health on productive cropland.</li>
+<li><strong>Federal Enhanced Soil Organic Carbon offset protocol.</strong> Under Canada’s Greenhouse Gas Offset Credit System, the protocol was still listed as under development in mid-2026, four years after the offset regulations were published (<a href="https://www.canada.ca/en/environment-climate-change/services/climate-change/pricing-pollution-how-it-will-work/output-based-pricing-system/federal-greenhouse-gas-offset-system/protocols.html">ECCC</a>).</li>
+<li><strong>Alberta’s Conservation Cropping Protocol.</strong> Once the province’s most widely used agricultural offset protocol, it ended on December 31, 2021, because reduced tillage had become common practice and no longer met Alberta’s additionality requirements (<a href="https://www.alberta.ca/agricultural-carbon-offsets">Government of Alberta</a>).</li>
+</ul>
+<p>The Alberta case shows the structural problem with offsets. Offsets only pay for practices that would not happen anyway. That creates a closed loop:</p>
+<ul>
+<li><strong>If a practice pays off privately and will see widespread uptake, offset systems will not pay for it,</strong> so the private case is the only case.</li>
+<li><strong>If a practice does not pay off privately, the public payment is small, temporary and uncertain,</strong> so investing on the strength of it is not a sound decision for a CEO.</li>
+</ul>
+</section>
+<section id="soil-health-has-to-make-sense-as-a-private-investment" class="level2">
+<h2 class="anchored" data-anchor-id="soil-health-has-to-make-sense-as-a-private-investment">Soil health has to make sense as a private investment</h2>
+<p>Current institutions do not provide a mechanism strong enough to support private investment in the public benefits of soil health. Until they do, the case for soil health needs to be made in private terms: yield, yield stability and reduced risk.</p>
+<p>There is evidence for the yield side of that case, which I discussed in an <a href="https://krotovina.ca/posts/soc-crop-yields/">earlier article on soil organic carbon and crop yields</a>. The evidence on yield stability, meaning whether higher soil organic carbon reduces yield losses in dry or otherwise stressful years, needs more research, and it is the part of the private case that matters most to a producer managing risk.</p>
+<p>One reasonable objection is that farm families think long-term. Owned land justifies a lower discount rate, and the Crop Planning Guide itself charges only a 1.5% opportunity cost on owned land equity, compared with 5.68% interest on variable expenses. Intergenerational benefits are real, and I would expect farmers to value them more than the general population does.</p>
+<p>A lower discount rate helps less than it might seem, though. For a practice with an ongoing annual cost, the discount rate has little effect. If a practice costs $25 per acre every year and its benefit arrives immediately, it needs $25 per acre of benefit every year at any rate. If the benefit is delayed, a lower rate helps only modestly:</p>
+<div id="tbl-discount" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-discount-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;2: Annual benefit needed to break even for a practice costing $25 per acre per year, at the guide’s land opportunity cost (1.5%) and operating interest rate (5.68%). Benefits and costs are held constant, and benefits are treated as certain.
+</figcaption>
+<div aria-describedby="tbl-discount-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Benefit timing</th>
+<th>Horizon</th>
+<th>Annual benefit needed at 1.5%</th>
+<th>At 5.68%</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Immediate</td>
+<td>Any</td>
+<td>$25.00</td>
+<td>$25.00</td>
+</tr>
+<tr class="even">
+<td>Starts after 3 years</td>
+<td>10 years</td>
+<td>$36.54</td>
+<td>$39.05</td>
+</tr>
+<tr class="odd">
+<td>Starts after 3 years</td>
+<td>20 years</td>
+<td>$30.11</td>
+<td>$32.40</td>
+</tr>
+<tr class="even">
+<td>Ramps up over 5 years</td>
+<td>10 years</td>
+<td>$31.67</td>
+<td>$32.89</td>
+</tr>
+<tr class="odd">
+<td>Ramps up over 5 years</td>
+<td>20 years</td>
+<td>$28.19</td>
+<td>$29.49</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The lower rate matters much more for one-time investments. For a one-time cost of $100 per acre with immediate, lasting benefits, the annual benefit needed over 20 years is $5.82 at 1.5% and $8.49 at 5.68%, a difference of almost a half. The intergenerational argument is strongest for practices with an up-front cost and lasting benefits, not for practices that add a cost every year. And a low discount rate does not pay this year’s bills: a practice still has to fit within the cash margin the business has.</p>
+</section>
+<section id="how-high-is-the-bar" class="level2">
+<h2 class="anchored" data-anchor-id="how-high-is-the-bar">How high is the bar?</h2>
+<p>The Crop Planning Guide gives a clear picture of the margins a practice has to fit inside. Using the guide’s figures for the Black soil zone, with the same expenses but Black soil zone average yields rather than target yields:</p>
+<div id="tbl-margins" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-margins-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3: Margins at Black soil zone average yields. From the 2026 Saskatchewan Crop Planning Guide. Total expenses include land and machinery opportunity costs and exclude owner labour and management.
+</figcaption>
+<div aria-describedby="tbl-margins-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Black soil zone, 2026</th>
+<th>Canola</th>
+<th>Hard red spring wheat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Price ($/bu)</td>
+<td>13.20</td>
+<td>7.00</td>
+</tr>
+<tr class="even">
+<td>Saskatchewan Black soil zone average yield (bu/ac)</td>
+<td>39.92</td>
+<td>53.85</td>
+</tr>
+<tr class="odd">
+<td>Return over variable expenses at average yield ($/ac)</td>
+<td>98.42</td>
+<td>27.90</td>
+</tr>
+<tr class="even">
+<td>Return over total expenses at average yield ($/ac)</td>
+<td>-97.07</td>
+<td>-167.59</td>
+</tr>
+<tr class="odd">
+<td>Crop and hail insurance premiums ($/ac)</td>
+<td>25.25</td>
+<td>19.00</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Return over total expenses is negative in both cases, but that figure includes land and machinery opportunity costs, so it is not a cash loss. The more useful number is the return over variable expenses, the cash margin in a typical year. In the Brown and Dark Brown zones, spring wheat does not even cover its variable expenses at average yields.</p>
+<p>Now consider a soil health practice that costs $25 per acre per year, for example cover crop seed and an extra field pass. In a typical year in the Black zone, that is about a quarter of the canola margin and about 90% of the spring wheat margin. To break even, it needs to raise yield by about 1.9 bushels of canola or 3.6 bushels of wheat per acre, every year (Figure&nbsp;1). If a practice causes a transition-year yield dip, the gap widens: a $25 cost plus a two-bushel wheat loss is about $39 per acre, more than the entire average-year margin.</p>
+<p>In my earlier article on soil organic carbon and crop yields, a one percentage point increase in SOC was associated with about 3.9 bushels per acre more wheat and 2.4 bushels per acre more canola. At guide prices, that is worth about $27 to $31 per acre per year. So the $25 practice would pay for itself through yield only after raising SOC by roughly 0.8 to 0.9 percentage points. That is a large change: in the top 15 cm, it represents roughly 15 Mg of carbon per hectare, an amount that typically takes decades to accumulate. For a practice with annual costs, the cost arrives every year from the start, and the yield benefit arrives slowly.</p>
+<div id="fig-breakeven" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-breakeven-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://krotovina.ca/posts/soil-health-business-case/breakeven_yield.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-breakeven-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Yield gain needed to break even as a share of Saskatchewan Black soil zone average yield, for added practice costs from $0 to $50 per acre per year. 2026 Saskatchewan Crop Planning Guide prices and average yields. The shaded band shows the range of crop and hail insurance premiums for canola and spring wheat.
+</figcaption>
+</figure>
+</div>
+<p>Crop and hail insurance premiums give a useful benchmark for what producers already pay to reduce risk: about $19 to $25 per acre for protection that pays out with certainty when a covered loss occurs. A soil health practice that claims to reduce drought losses is competing with that benchmark, with a slower, less certain and harder-to-verify payout.</p>
+<p>Under these margins, a soil health practice is viable for the farm business only if it does at least one of four things:</p>
+<ol type="1">
+<li><strong>Raises yield enough to cover its cost,</strong> roughly 5 to 7% of average yield in the examples above, within a time frame the business can carry.</li>
+<li><strong>Lowers other costs.</strong> Reduced tillage cut fuel and labour costs, while conserving soil moisture and reducing erosion. Those private benefits, not carbon payments, are why it spread across the Prairies.</li>
+<li><strong>Reduces downside risk by an amount worth paying for,</strong> judged against what insurance already costs.</li>
+<li><strong>Increases upside potential by an amount worth paying for,</strong> for example by building a pool of organic nitrogen that mineralizes most in warm, moist years, when crops can use it to reach higher yields.</li>
+</ol>
+<p>A practice that adds cost without doing at least one of these is not a hard sell because producers lack information or concern. It is not viable in a business operating under these margins.</p>
+</section>
+<section id="what-this-means" class="level2">
+<h2 class="anchored" data-anchor-id="what-this-means">What this means</h2>
+<p><strong>For researchers,</strong> soil health results should be reported in the terms of the decision producers face: yield stability across wet and dry years, upside potential in good years, transition-year risk and who carries it, payback period, and effects on land value. Average yield differences alone do not answer the question a farm manager is asking.</p>
+<p><strong>For policy,</strong> a more realistic direction than paying for hard-to-measure public benefits is to underwrite the risk of transition. Nitrogen insurance is one example. <a href="https://www.nature.com/articles/s43247-025-03008-3">Mandrini et al.&nbsp;(2025)</a> propose an insurance product that protects farmers who follow lower, science-based nitrogen recommendations against the yield loss of an unfavourable year. It is an institution designed around the farmer’s risk rather than against it. Additionally, farmers that reduce their risks by increasing soil health should see a benefit in terms of reduced insurance premiums, an approach Alberta’s Agriculture Financial Services Corporation is <a href="https://afsc.ca/news/pilot-project-explores-boosting-resilience-through-soil-organic-carbon/">currently piloting</a></p>
+<p><strong>Limitations.</strong> Some practices with high public value will never pass the private test, such as riparian buffers and wetland retention on productive land. Those are where direct payment programs like ALUS make sense, and the argument here does not apply to them. The Crop Planning Guide figures are provincial estimates, and the guide itself notes that its prices may not reflect current local prices. The $25 practice cost is illustrative rather than the cost of a specific practice. The SOC and yield relationship is an association across fields, and a management-driven SOC increase may deliver less yield than that relationship suggests. The nitrogen analysis is for Illinois corn: the asymmetry in risk should carry over to Prairie crops, but the magnitudes will differ. Finally, the private case for soil health rests most on yield stability and upside potential, and that is where the Prairie evidence is weakest.</p>
+<p>In a democracy where cost of living dominates public concern, policies seen to raise food costs in order to produce public goods are very unlikely to win public support. Soil health will scale when it makes sense on the farm, under the margins farmers actually face.</p>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<p>Agriculture Financial Services Corporation. 2025. Pilot project explores boosting resilience through soil organic carbon. <a href="https://afsc.ca/news/pilot-project-explores-boosting-resilience-through-soil-organic-carbon/" class="uri">https://afsc.ca/news/pilot-project-explores-boosting-resilience-through-soil-organic-carbon/</a></p>
+<p>Angus Reid Institute. 2026. Election +365: A year post-Carney win. <a href="https://angusreid.org/carney-one-year-approval-campaign-promises-liberals/" class="uri">https://angusreid.org/carney-one-year-approval-campaign-promises-liberals/</a></p>
+<p>Congreves, K. A. 2025. Agricultural environmental ethics: an emerging way to understand and solve sustainability challenges. <em>npj Sustainable Agriculture</em> 3: 28. <a href="https://doi.org/10.1038/s44264-025-00071-3" class="uri">https://doi.org/10.1038/s44264-025-00071-3</a></p>
+<p>Coppess, J., M. Liu, E. J. Diaz-Vallejo and N. Loduca. 2026. Conservation &amp; Risk, Part 4: Approaching the Nitrogen Application Question. <em>farmdoc daily</em> (16):162. University of Illinois at Urbana-Champaign.<a href="https://farmdocdaily.illinois.edu/2026/09/conservation-risk-part-4-approaching-the-nitrogen-application-question.html" class="uri">https://farmdocdaily.illinois.edu/2026/09/conservation-risk-part-4-approaching-the-nitrogen-application-question.html</a></p>
+<p>Mandrini, G., et al.&nbsp;2025. A market-based insurance approach aligns environmental and economic outcomes in maize nitrogen management. <em>Communications Earth &amp; Environment</em>. <a href="https://www.nature.com/articles/s43247-025-03008-3" class="uri">https://www.nature.com/articles/s43247-025-03008-3</a></p>
+<p>Ostrom, E. 2005. <em>Understanding Institutional Diversity</em>. Princeton University Press. <a href="https://doi.org/10.2307/j.ctt7s7wm" class="uri">https://doi.org/10.2307/j.ctt7s7wm</a></p>
+<p>PROOF. 2026. New data on household food insecurity in 2025. University of Toronto. <a href="https://proof.utoronto.ca/2026/new-data-on-household-food-insecurity-in-2025/" class="uri">https://proof.utoronto.ca/2026/new-data-on-household-food-insecurity-in-2025/</a></p>
+<p>RBC Climate Action Institute. 2026. Consumer Pulse Check: Urgent action, yes, but balanced with economic priorities. <a href="https://www.rbc.com/en/thought-leadership/climate-action/consumer-pulse-check-urgent-action-yes-but-balanced-with-economic-priorities/" class="uri">https://www.rbc.com/en/thought-leadership/climate-action/consumer-pulse-check-urgent-action-yes-but-balanced-with-economic-priorities/</a></p>
+<p>Saskatchewan Ministry of Agriculture. 2026. <em>Crop Planning Guide 2026</em>. <a href="https://publications.saskatchewan.ca/api/v1/products/127932/formats/153137/download" class="uri">https://publications.saskatchewan.ca/api/v1/products/127932/formats/153137/download</a></p>
+
+
+</section>
+
+ ]]></description>
+  <category>soil health</category>
+  <category>policy</category>
+  <category>farm economics</category>
+  <category>carbon markets</category>
+  <guid>https://krotovina.ca/posts/soil-health-business-case/</guid>
+  <pubDate>Sun, 29 Nov 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://krotovina.ca/posts/soil-health-business-case/breakeven_yield.png" medium="image" type="image/png" height="93" width="144"/>
+</item>
 <item>
   <title>Where to Collect Soil Samples? Key Considerations When Designing a Soil Sampling Campaign</title>
-  <link>https://yourdomain.com/posts/sampling-designs/</link>
+  <link>https://krotovina.ca/posts/sampling-designs/</link>
   <description><![CDATA[ 
 
 
@@ -320,7 +559,7 @@ font-style: inherit;">2</span>, any)]</span></code></pre></div></div>
 <div id="fig-jsd" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-jsd-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="https://yourdomain.com/posts/sampling-designs/jsd_sample_size.png" class="img-fluid figure-img">
+<img src="https://krotovina.ca/posts/sampling-designs/jsd_sample_size.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-jsd-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;1: Mean Jensen-Shannon divergence between cLHS samples and the population, by sample size. The dashed line marks where the fitted curve reaches 95% of its decline.
@@ -561,7 +800,7 @@ font-style: inherit;">&lt;-</span> df[idx, ]</span></code></pre></div></div>
 <div id="fig-maps" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-maps-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="https://yourdomain.com/posts/sampling-designs/design_maps.png" class="img-fluid figure-img">
+<img src="https://krotovina.ca/posts/sampling-designs/design_maps.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-maps-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;2: Sample locations for each design over a hillshade of the 5 m LiDAR DEM (vertical exaggeration ×3).
@@ -575,7 +814,7 @@ Figure&nbsp;2: Sample locations for each design over a hillshade of the 5 m LiDA
 <div id="fig-pc" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-pc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="https://yourdomain.com/posts/sampling-designs/design_pc_space.png" class="img-fluid figure-img">
+<img src="https://krotovina.ca/posts/sampling-designs/design_pc_space.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3: Sample points (red) plotted on the first two principal components of the covariates, with the population in grey.
@@ -589,7 +828,7 @@ Figure&nbsp;3: Sample points (red) plotted on the first two principal components
 <div id="fig-nh-map" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-nh-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="https://yourdomain.com/posts/sampling-designs/design_normheight_map.png" class="img-fluid figure-img">
+<img src="https://krotovina.ca/posts/sampling-designs/design_normheight_map.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-nh-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;4: Sample points classified by normalized height for each design.
@@ -599,7 +838,7 @@ Figure&nbsp;4: Sample points classified by normalized height for each design.
 <div id="fig-nh-share" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-nh-share-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="https://yourdomain.com/posts/sampling-designs/design_normheight_share.png" class="img-fluid figure-img">
+<img src="https://krotovina.ca/posts/sampling-designs/design_normheight_share.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-nh-share-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;5: Share of sample points in each normalized height class compared with the share of area.
@@ -724,14 +963,14 @@ font-style: inherit;">mask</span>(cov, frame)</span></code></pre></div></div>
   <category>sampling design</category>
   <category>predictive soil mapping</category>
   <category>R</category>
-  <guid>https://yourdomain.com/posts/sampling-designs/</guid>
+  <guid>https://krotovina.ca/posts/sampling-designs/</guid>
   <pubDate>Thu, 19 Nov 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://yourdomain.com/posts/sampling-designs/design_maps.png" medium="image" type="image/png" height="60" width="144"/>
+  <media:content url="https://krotovina.ca/posts/sampling-designs/design_maps.png" medium="image" type="image/png" height="60" width="144"/>
 </item>
 <item>
   <title>Fixed Depth vs Equivalent Soil Mass: Why Soil Carbon Stocks Need a Common Reference Mass</title>
   <dc:creator>Preston Sorenson</dc:creator>
-  <link>https://yourdomain.com/posts/fixed-depth-vs-esm/</link>
+  <link>https://krotovina.ca/posts/fixed-depth-vs-esm/</link>
   <description><![CDATA[ 
 
 
@@ -1432,7 +1671,7 @@ font-style: inherit;">"bottom"</span>)</span>
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://yourdomain.com/posts/fixed-depth-vs-esm/index_files/figure-html/unnamed-chunk-4-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="https://krotovina.ca/posts/fixed-depth-vs-esm/index_files/figure-html/unnamed-chunk-4-1.png" class="img-fluid figure-img" width="672"></p>
 <figcaption>Cumulative SOC against cumulative soil mass for the PSCB network averages in 1996 and 2018. The dashed line marks the reference soil mass (the 1996 mass to 30 cm). Points mark the 10 cm layer boundaries.</figcaption>
 </figure>
 </div>
@@ -1955,14 +2194,14 @@ font-style: inherit;">"ESM change (Mg C/ha)"</span>))</span></code></pre></div><
   <category>soil carbon</category>
   <category>soil measurement</category>
   <category>soil data</category>
-  <guid>https://yourdomain.com/posts/fixed-depth-vs-esm/</guid>
+  <guid>https://krotovina.ca/posts/fixed-depth-vs-esm/</guid>
   <pubDate>Fri, 13 Nov 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://yourdomain.com/posts/fixed-depth-vs-esm/esm_cumulative.png" medium="image" type="image/png" height="99" width="144"/>
+  <media:content url="https://krotovina.ca/posts/fixed-depth-vs-esm/esm_cumulative.png" medium="image" type="image/png" height="99" width="144"/>
 </item>
 <item>
   <title>How Many Samples Does It Take to Map a Contaminated Soil Plume Accurately?</title>
   <dc:creator>Preston Sorenson</dc:creator>
-  <link>https://yourdomain.com/posts/plume-sampling/</link>
+  <link>https://krotovina.ca/posts/plume-sampling/</link>
   <description><![CDATA[ 
 
 
@@ -2089,14 +2328,14 @@ font-style: inherit;">"ESM change (Mg C/ha)"</span>))</span></code></pre></div><
   <category>contaminated sites</category>
   <category>soil data</category>
   <category>soil measurement</category>
-  <guid>https://yourdomain.com/posts/plume-sampling/</guid>
+  <guid>https://krotovina.ca/posts/plume-sampling/</guid>
   <pubDate>Mon, 09 Nov 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://yourdomain.com/posts/plume-sampling/plume_sparse.png" medium="image" type="image/png" height="136" width="144"/>
+  <media:content url="https://krotovina.ca/posts/plume-sampling/plume_sparse.png" medium="image" type="image/png" height="136" width="144"/>
 </item>
 <item>
   <title>Can Earlier Seeding Help Reduce Canola Heat Stress Losses?</title>
   <dc:creator>Preston Sorenson</dc:creator>
-  <link>https://yourdomain.com/posts/canola-seeding-dates/</link>
+  <link>https://krotovina.ca/posts/canola-seeding-dates/</link>
   <description><![CDATA[ 
 
 
@@ -2109,13 +2348,13 @@ font-style: inherit;">"ESM change (Mg C/ha)"</span>))</span></code></pre></div><
 <p>Across six locations in Saskatchewan, the 26-model ensemble under a moderate emissions scenario (SSP2-4.5) projects mean July daily maximum temperatures rising by roughly 3.5 to 4°C by 2071 to 2100, compared with 1991 to 2020. The number of July days above 30°C roughly doubles to quadruples. At Saskatoon, for example, it rises from about 6 days to about 16; at Melfort, from about 3 to about 12.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://yourdomain.com/posts/canola-seeding-dates/fig3a_july_tmax.png" class="img-fluid figure-img"></p>
+<p><img src="https://krotovina.ca/posts/canola-seeding-dates/fig3a_july_tmax.png" class="img-fluid figure-img"></p>
 <figcaption>July mean daily maximum temperature at six Saskatchewan locations, SSP2-4.5. Lines are the median across 26 CanDCS-M6 climate models. Bands show the 10th to 90th percentile across models. Shading marks the three analysis periods.</figcaption>
 </figure>
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://yourdomain.com/posts/canola-seeding-dates/fig3b_july_hot_days.png" class="img-fluid figure-img"></p>
+<p><img src="https://krotovina.ca/posts/canola-seeding-dates/fig3b_july_hot_days.png" class="img-fluid figure-img"></p>
 <figcaption>Number of July days above 30°C at the same locations. Lines and bands as above.</figcaption>
 </figure>
 </div>
@@ -2138,7 +2377,7 @@ font-style: inherit;">"ESM change (Mg C/ha)"</span>))</span></code></pre></div><
 <p>At every location and in every period, heat-stress loss rises steadily with later seeding. Earlier-seeded canola flowers earlier, before the hottest part of July.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://yourdomain.com/posts/canola-seeding-dates/fig1_loss_by_seeding_date.png" class="img-fluid figure-img"></p>
+<p><img src="https://krotovina.ca/posts/canola-seeding-dates/fig1_loss_by_seeding_date.png" class="img-fluid figure-img"></p>
 <figcaption>Flowering heat-stress yield loss by seeding date at six Saskatchewan locations, SSP2-4.5. Lines are the ensemble median and bands the 10th to 90th percentile across 26 climate models. Crosses mark dates where spring or fall frost risk exceeds 1 year in 5; circles mark the lowest-loss date within frost limits.</figcaption>
 </figure>
 </div>
@@ -2149,7 +2388,7 @@ font-style: inherit;">"ESM change (Mg C/ha)"</span>))</span></code></pre></div><
 <p>Because heat loss keeps falling the earlier you seed, the limit on early seeding is frost risk.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://yourdomain.com/posts/canola-seeding-dates/fig2_seeding_frost_risk.png" class="img-fluid figure-img"></p>
+<p><img src="https://krotovina.ca/posts/canola-seeding-dates/fig2_seeding_frost_risk.png" class="img-fluid figure-img"></p>
 <figcaption>Share of years with spring frost on seedlings, by seeding date, at six Saskatchewan locations under SSP2-4.5. The dashed line marks the 1-in-5 risk tolerance.</figcaption>
 </figure>
 </div>
@@ -2293,14 +2532,14 @@ font-style: inherit;">"ESM change (Mg C/ha)"</span>))</span></code></pre></div><
   <category>canola</category>
   <category>climate scenarios</category>
   <category>crop yield</category>
-  <guid>https://yourdomain.com/posts/canola-seeding-dates/</guid>
+  <guid>https://krotovina.ca/posts/canola-seeding-dates/</guid>
   <pubDate>Fri, 06 Nov 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://yourdomain.com/posts/canola-seeding-dates/fig1_loss_by_seeding_date.png" medium="image" type="image/png" height="101" width="144"/>
+  <media:content url="https://krotovina.ca/posts/canola-seeding-dates/fig1_loss_by_seeding_date.png" medium="image" type="image/png" height="101" width="144"/>
 </item>
 <item>
   <title>How Many Soil Samples Does It Take to Detect a Soil Carbon Change?</title>
   <dc:creator>Preston Sorenson</dc:creator>
-  <link>https://yourdomain.com/posts/detecting-soil-carbon-change/detecting-soil-carbon-change.html</link>
+  <link>https://krotovina.ca/posts/detecting-soil-carbon-change/detecting-soil-carbon-change.html</link>
   <description><![CDATA[ 
 
 
@@ -2345,7 +2584,7 @@ font-style: inherit;">"ESM change (Mg C/ha)"</span>))</span></code></pre></div><
 <p>Over a five-year monitoring interval, those become changes of roughly <strong>0.15 Mg C/ha (no-till)</strong> and <strong>0.22 Mg C/ha (cover crop)</strong>. Feed them into the formula with the real S values, and the sample numbers become quite large.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://yourdomain.com/posts/detecting-soil-carbon-change/power_vs_real_rates.png" class="img-fluid figure-img"></p>
+<p><img src="https://krotovina.ca/posts/detecting-soil-carbon-change/power_vs_real_rates.png" class="img-fluid figure-img"></p>
 <figcaption>Samples needed to detect a given SOC stock change, at 90% power and α = 0.05, using the paired standard deviation of the change from real repeat-sample data. Detecting the five-year signal from either practice (dashed lines) requires thousands to tens of thousands of samples.</figcaption>
 </figure>
 </div>
@@ -2396,7 +2635,7 @@ font-style: inherit;">"ESM change (Mg C/ha)"</span>))</span></code></pre></div><
 <p>However, VM0042 requires SOC stocks to be remeasured at least every five years. Proponents need to be realistic about what is likely to be observable over a five-year period: small changes, carrying large uncertainty deductions.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://yourdomain.com/posts/detecting-soil-carbon-change/samples_vs_interval.png" class="img-fluid figure-img"></p>
+<p><img src="https://krotovina.ca/posts/detecting-soil-carbon-change/samples_vs_interval.png" class="img-fluid figure-img"></p>
 <figcaption>Samples needed as the monitoring interval lengthens, at the real paired variability for each dataset. Even waiting for SOC to accumalate, reaching a large-but-conceivable program of around 100 samples takes decades.</figcaption>
 </figure>
 </div>
@@ -2408,7 +2647,7 @@ font-style: inherit;">"ESM change (Mg C/ha)"</span>))</span></code></pre></div><
 <p>The Saskatchewan data show this directly. The gain over 1996 to 2018 concentrates in the top 10 cm: the 0 to 10 cm layer holds about two-thirds of the 0 to 30 cm change, while carrying roughly half the variability.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://yourdomain.com/posts/detecting-soil-carbon-change/depth_dilution.png" class="img-fluid figure-img"></p>
+<p><img src="https://krotovina.ca/posts/detecting-soil-carbon-change/depth_dilution.png" class="img-fluid figure-img"></p>
 <figcaption>Samples needed to detect the observed SOC change by depth increment, from the Saskatchewan dataset (1996 to 2018, equivalent soil mass basis). Measuring the shallow layer, where the change concentrates, needs meaningfully fewer samples than a deeper composite.</figcaption>
 </figure>
 </div>
@@ -2427,14 +2666,14 @@ font-style: inherit;">"ESM change (Mg C/ha)"</span>))</span></code></pre></div><
   <category>MMRV</category>
   <category>carbon markets</category>
   <category>soil measurement</category>
-  <guid>https://yourdomain.com/posts/detecting-soil-carbon-change/detecting-soil-carbon-change.html</guid>
+  <guid>https://krotovina.ca/posts/detecting-soil-carbon-change/detecting-soil-carbon-change.html</guid>
   <pubDate>Fri, 23 Oct 2026 04:00:00 GMT</pubDate>
-  <media:content url="https://yourdomain.com/posts/detecting-soil-carbon-change/power_vs_real_rates.png" medium="image" type="image/png" height="95" width="144"/>
+  <media:content url="https://krotovina.ca/posts/detecting-soil-carbon-change/power_vs_real_rates.png" medium="image" type="image/png" height="95" width="144"/>
 </item>
 <item>
   <title>SOC, SIC, and Total Carbon: Measuring the Major Types of Soil Carbon</title>
   <dc:creator>Preston Sorenson</dc:creator>
-  <link>https://yourdomain.com/posts/soc-vs-sic/soc-vs-sic-post.html</link>
+  <link>https://krotovina.ca/posts/soc-vs-sic/soc-vs-sic-post.html</link>
   <description><![CDATA[ 
 
 
@@ -2452,7 +2691,7 @@ font-style: inherit;">"ESM change (Mg C/ha)"</span>))</span></code></pre></div><
 <p>The two pools form, move, and change for different reasons and on different timescales, and they are not distributed the same way through the soil profile. Organic carbon is concentrated near the surface and falls off with depth. Carbonate is the opposite: typically low at the surface and accumulates as you move deeper in the profile.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://yourdomain.com/posts/soc-vs-sic/carbon_depth_pattern.png" class="img-fluid figure-img"></p>
+<p><img src="https://krotovina.ca/posts/soc-vs-sic/carbon_depth_pattern.png" class="img-fluid figure-img"></p>
 <figcaption>Organic and inorganic carbon follow opposite depth patterns. In soils that contain carbonate, organic carbon (left) is concentrated near the surface and declines with depth, while carbonate (right) is low at the surface and accumulates with depth. From the National Pedon Database, restricted to the profiles that contain calcium carbonate measurements; each panel shows the median of measured values by depth.</figcaption>
 </figure>
 </div>
@@ -2464,14 +2703,14 @@ font-style: inherit;">"ESM change (Mg C/ha)"</span>))</span></code></pre></div><
 <p>And calcareous soils are not rare in the Canadian Prairies. Across agricultural Saskatchewan, a large share of soils are mapped as calcareous, concentrated through the central and eastern plains. These soils have significant SIC contents in the B horizon (near-surface subsoil), and sometimes the A horizon (the topsoil).</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://yourdomain.com/posts/soc-vs-sic/sk_calcareous_soils.png" class="img-fluid figure-img"></p>
+<p><img src="https://krotovina.ca/posts/soc-vs-sic/sk_calcareous_soils.png" class="img-fluid figure-img"></p>
 <figcaption>Calcareous soils across agricultural Saskatchewan, from the provincial Detailed Soil Survey. Shading shows the share of each polygon classified as a calcareous soil (subgroups carrying a calcareous designation). About 44% of the mapped agricultural area contains some calcareous soil. Because calcareous soils contain carbonate, this directly indicates where soil inorganic carbon is present. Rendered from the Saskatchewan Detailed Soil Survey (DSS v3).</figcaption>
 </figure>
 </div>
 <p>A calcareous classification is a direct indicator, but it does not catch everything. The Canadian soil classification has no calcareous Vertisol subgroup, so heavy clay Vertisols are never flagged as calcareous even when they carry carbonate. Soil pH captures these cases: alkaline soils are where carbonate, and therefore inorganic carbon, is most likely to be present. The calcareous classification and soil pH together give a good idea where inorganic carbon is likely to matter for soil carbon measurements.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://yourdomain.com/posts/soc-vs-sic/sk_surface_ph.png" class="img-fluid figure-img"></p>
+<p><img src="https://krotovina.ca/posts/soc-vs-sic/sk_surface_ph.png" class="img-fluid figure-img"></p>
 <figcaption>Surface soil pH across agricultural Saskatchewan, from the provincial Detailed Soil Survey. Alkaline soils (orange and brown) are where carbonate, and therefore inorganic carbon, is most likely to be significant, including high-pH clay soils such as Vertisols that do not have a calcareous-subgroup classification. Note that surface pH understates subsurface carbonate, since carbonates are often leached from the surface horizon even in alkaline soils. Rendered from the Saskatchewan Detailed Soil Survey (DSS v3).</figcaption>
 </figure>
 </div>
@@ -2509,14 +2748,14 @@ font-style: inherit;">"ESM change (Mg C/ha)"</span>))</span></code></pre></div><
   <category>MMRV</category>
   <category>carbon markets</category>
   <category>soil measurement</category>
-  <guid>https://yourdomain.com/posts/soc-vs-sic/soc-vs-sic-post.html</guid>
+  <guid>https://krotovina.ca/posts/soc-vs-sic/soc-vs-sic-post.html</guid>
   <pubDate>Sun, 18 Oct 2026 04:00:00 GMT</pubDate>
-  <media:content url="https://yourdomain.com/posts/soc-vs-sic/sk_calcareous_soils.png" medium="image" type="image/png" height="159" width="144"/>
+  <media:content url="https://krotovina.ca/posts/soc-vs-sic/sk_calcareous_soils.png" medium="image" type="image/png" height="159" width="144"/>
 </item>
 <item>
   <title>The Soil Landscape Grids of Canada (100 m): A Preliminary Product That Is Not Yet Ready for Use</title>
   <dc:creator>Preston Sorenson</dc:creator>
-  <link>https://yourdomain.com/posts/soil-landscape-grids-review/soil-grids-post.html</link>
+  <link>https://krotovina.ca/posts/soil-landscape-grids-review/soil-grids-post.html</link>
   <description><![CDATA[ 
 
 
@@ -2558,20 +2797,20 @@ Note
 <p><strong>Terrain covariates derived from a contour-based elevation model.</strong> Many of the covariates (slope, curvature, topographic position, valley depth, topographic wetness index, landform classes, and others) are derived from a national digital elevation model. When a soil map built on those terrain derivatives shows nested, concentric lines like the two examples below, from different regions, it means the elevation model itself carries contour-line interpolation artifacts, a known characteristic of national elevation data interpolated from digitized topographic contours. The terrain derivatives inherit the pattern, and the model recreates it straight into the carbon predictions.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://yourdomain.com/posts/soil-landscape-grids-review/contour_artifact.png" class="img-fluid figure-img"></p>
+<p><img src="https://krotovina.ca/posts/soil-landscape-grids-review/contour_artifact.png" class="img-fluid figure-img"></p>
 <figcaption>Contouring artifacts (Boreal Transition, Saskatchewan) in the 0 to 5 cm soil organic carbon layer (scene roughly 41 km across). Predicted carbon forms nested, concentric lines that mirror elevation contours rather than real soil variation, the signature of a digital elevation model interpolated from contour lines. Rendered from the Soil Landscape Grids of Canada, version dated 2026-02-11.</figcaption>
 </figure>
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://yourdomain.com/posts/soil-landscape-grids-review/contour_artifact_southern_mb.png" class="img-fluid figure-img"></p>
+<p><img src="https://krotovina.ca/posts/soil-landscape-grids-review/contour_artifact_southern_mb.png" class="img-fluid figure-img"></p>
 <figcaption>The same contouring pattern in a different region (southern Manitoba, scene roughly 25 km across), with contour-parallel banding and straight field and section lines. The recurrence of the pattern across separate areas indicates a systemic issue. Rendered from the Soil Landscape Grids of Canada, version dated 2026-02-11.</figcaption>
 </figure>
 </div>
 <p><strong>Vector datasets used as covariates and masks.</strong> The covariate set also includes polygon (vector) data, such as a national surficial geology map, and the product applies a depth-to-bedrock layer compiled from multiple raster and vector sources. The authors themselves note that this compilation produced abrupt division lines that needed correcting. Hard, straight edges of exactly this kind appear in the output, including the discontinuity along the Manitoba/Ontario border below. Soil does not change character along an administrative or map-sheet boundary, so these edges are covariate or data-compilation artifacts, not real soil variation.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://yourdomain.com/posts/soil-landscape-grids-review/border_artifact_mb_on.png" class="img-fluid figure-img"></p>
+<p><img src="https://krotovina.ca/posts/soil-landscape-grids-review/border_artifact_mb_on.png" class="img-fluid figure-img"></p>
 <figcaption>A sharp discontinuity in the 0 to 5 cm soil organic carbon layer along the Manitoba/Ontario border (scene roughly 31 km across). Values are highly variable on one side and nearly uniform on the other, with the transition following the provincial boundary, a pattern that can only enter through a vector covariate or a change in data or processing along that line. Rendered from the Soil Landscape Grids of Canada, version dated 2026-02-11.</figcaption>
 </figure>
 </div>
@@ -2611,14 +2850,14 @@ Note
   <category>predictive soil mapping</category>
   <category>soil data</category>
   <category>commentary</category>
-  <guid>https://yourdomain.com/posts/soil-landscape-grids-review/soil-grids-post.html</guid>
+  <guid>https://krotovina.ca/posts/soil-landscape-grids-review/soil-grids-post.html</guid>
   <pubDate>Sun, 11 Oct 2026 04:00:00 GMT</pubDate>
-  <media:content url="https://yourdomain.com/posts/soil-landscape-grids-review/contour_artifact.png" medium="image" type="image/png" height="82" width="144"/>
+  <media:content url="https://krotovina.ca/posts/soil-landscape-grids-review/contour_artifact.png" medium="image" type="image/png" height="82" width="144"/>
 </item>
 <item>
   <title>Soil Carbon Tracks the Rain: A Caution for Carbon Monitoring</title>
   <dc:creator>Preston Sorenson</dc:creator>
-  <link>https://yourdomain.com/posts/som-climate-cycles/</link>
+  <link>https://krotovina.ca/posts/som-climate-cycles/</link>
   <description><![CDATA[ 
 
 
@@ -2634,7 +2873,7 @@ Note
 <p>The result was striking in its simplicity.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://yourdomain.com/posts/som-climate-cycles/som_precipitation.png" class="img-fluid figure-img"></p>
+<p><img src="https://krotovina.ca/posts/som-climate-cycles/som_precipitation.png" class="img-fluid figure-img"></p>
 <figcaption>Five-year moving averages of soil organic matter (black, left axis, with one-standard-deviation error bars) and total annual precipitation (blue, right axis) for a southeastern Saskatchewan farm, 2013-2022. From Sorenson &amp; Bedard-Haughn (2025), <em>Canadian Journal of Soil Science</em>, used under CC BY.</figcaption>
 </figure>
 </div>
@@ -2662,14 +2901,14 @@ Note
   <category>soil carbon</category>
   <category>soil monitoring</category>
   <category>climate variability</category>
-  <guid>https://yourdomain.com/posts/som-climate-cycles/</guid>
+  <guid>https://krotovina.ca/posts/som-climate-cycles/</guid>
   <pubDate>Sun, 20 Sep 2026 04:00:00 GMT</pubDate>
-  <media:content url="https://yourdomain.com/posts/som-climate-cycles/som_precipitation.png" medium="image" type="image/png" height="107" width="144"/>
+  <media:content url="https://krotovina.ca/posts/som-climate-cycles/som_precipitation.png" medium="image" type="image/png" height="107" width="144"/>
 </item>
 <item>
   <title>How Much Carbon Can No-Till Still Sequester? A Saskatchewan Forecast to 2100</title>
   <dc:creator>Preston Sorenson</dc:creator>
-  <link>https://yourdomain.com/posts/notill-carbon-sequestration/</link>
+  <link>https://krotovina.ca/posts/notill-carbon-sequestration/</link>
   <description><![CDATA[ 
 
 
@@ -2687,7 +2926,7 @@ Note
 <p>This figure is the whole story in one line. The steep black curve is the historical change in soil organic carbon; the coloured curves are the three future climate scenarios.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://yourdomain.com/posts/notill-carbon-sequestration/soc_trajectory.png" class="img-fluid figure-img"></p>
+<p><img src="https://krotovina.ca/posts/notill-carbon-sequestration/soc_trajectory.png" class="img-fluid figure-img"></p>
 <figcaption>Modelled soil organic carbon stock in Saskatchewan cropland: historical gains (black) and future trajectories under low (SSP126), moderate (SSP245), and high (SSP585) emissions. From Sorenson et al.&nbsp;(2024), <em>Canadian Journal of Soil Science</em>, used under CC BY.</figcaption>
 </figure>
 </div>
@@ -2717,14 +2956,14 @@ Note
   <category>no-till</category>
   <category>process modelling</category>
   <category>MMRV</category>
-  <guid>https://yourdomain.com/posts/notill-carbon-sequestration/</guid>
+  <guid>https://krotovina.ca/posts/notill-carbon-sequestration/</guid>
   <pubDate>Sun, 20 Sep 2026 04:00:00 GMT</pubDate>
-  <media:content url="https://yourdomain.com/posts/notill-carbon-sequestration/soc_trajectory.png" medium="image" type="image/png" height="107" width="144"/>
+  <media:content url="https://krotovina.ca/posts/notill-carbon-sequestration/soc_trajectory.png" medium="image" type="image/png" height="107" width="144"/>
 </item>
 <item>
   <title>Canola Yields in a Warming Climate: A Scenario Map for Saskatchewan</title>
   <dc:creator>Preston Sorenson</dc:creator>
-  <link>https://yourdomain.com/posts/canola-climate-scenarios/canola-climate-post.html</link>
+  <link>https://krotovina.ca/posts/canola-climate-scenarios/canola-climate-post.html</link>
   <description><![CDATA[ 
 
 
@@ -2746,7 +2985,7 @@ Note
 <p>This is the figure that pulls it together: the relative change in canola yield across all three scenarios (rows) and three future periods (columns), all measured against the near-term low-emissions baseline.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://yourdomain.com/posts/canola-climate-scenarios/canola_climate_scenarios.png" class="img-fluid figure-img"></p>
+<p><img src="https://krotovina.ca/posts/canola-climate-scenarios/canola_climate_scenarios.png" class="img-fluid figure-img"></p>
 <figcaption>Relative change in modelled canola yield across three emissions scenarios (rows) and three future periods (columns), Saskatchewan. Blue is near baseline; orange to red are progressively larger losses. From Sorenson et al.&nbsp;(2025), <em>FACETS</em>, used under CC BY.</figcaption>
 </figure>
 </div>
@@ -2776,14 +3015,14 @@ Note
   <category>crop yield</category>
   <category>climate scenarios</category>
   <category>predictive modelling</category>
-  <guid>https://yourdomain.com/posts/canola-climate-scenarios/canola-climate-post.html</guid>
+  <guid>https://krotovina.ca/posts/canola-climate-scenarios/canola-climate-post.html</guid>
   <pubDate>Sat, 19 Sep 2026 04:00:00 GMT</pubDate>
-  <media:content url="https://yourdomain.com/posts/canola-climate-scenarios/canola_climate_scenarios.png" medium="image" type="image/png" height="126" width="144"/>
+  <media:content url="https://krotovina.ca/posts/canola-climate-scenarios/canola_climate_scenarios.png" medium="image" type="image/png" height="126" width="144"/>
 </item>
 <item>
   <title>What Soil Organic Carbon Is Worth to Prairie Crop Yields</title>
   <dc:creator>Preston Sorenson</dc:creator>
-  <link>https://yourdomain.com/posts/soc-crop-yields/</link>
+  <link>https://krotovina.ca/posts/soc-crop-yields/</link>
   <description><![CDATA[ 
 
 
@@ -2796,7 +3035,7 @@ Note
 <p>You cannot study something you cannot measure everywhere, so the first step was a wall-to-wall map of topsoil organic carbon. I combined 5014 historical soil samples with satellite imagery, climate data, and terrain information, and trained a machine-learning model (a random forest) to predict SOC across the whole agricultural region at 250 m resolution. The result is the map below.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://yourdomain.com/posts/soc-crop-yields/soc_map_saskatchewan.png" class="img-fluid figure-img"></p>
+<p><img src="https://krotovina.ca/posts/soc-crop-yields/soc_map_saskatchewan.png" class="img-fluid figure-img"></p>
 <figcaption>Predicted topsoil organic carbon across Saskatchewan’s agricultural region. From Sorenson et al.&nbsp;(2024), <em>Agronomy Journal</em>, used under CC BY.</figcaption>
 </figure>
 </div>
@@ -2832,9 +3071,9 @@ Note
   <category>predictive soil mapping</category>
   <category>crop yield</category>
   <category>remote sensing</category>
-  <guid>https://yourdomain.com/posts/soc-crop-yields/</guid>
+  <guid>https://krotovina.ca/posts/soc-crop-yields/</guid>
   <pubDate>Fri, 18 Sep 2026 04:00:00 GMT</pubDate>
-  <media:content url="https://yourdomain.com/posts/soc-crop-yields/soc_map_saskatchewan.png" medium="image" type="image/png" height="133" width="144"/>
+  <media:content url="https://krotovina.ca/posts/soc-crop-yields/soc_map_saskatchewan.png" medium="image" type="image/png" height="133" width="144"/>
 </item>
 </channel>
 </rss>

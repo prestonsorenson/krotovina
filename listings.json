@@ -2,6 +2,7 @@
   {
     "listing": "/blog.html",
     "items": [
+      "/posts/soil-health-business-case/index.html",
       "/posts/sampling-designs/index.html",
       "/posts/fixed-depth-vs-esm/index.html",
       "/posts/plume-sampling/index.html",
@@ -18,6 +19,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/soil-health-business-case/index.html",
       "/posts/sampling-designs/index.html",
       "/posts/fixed-depth-vs-esm/index.html",
       "/posts/plume-sampling/index.html",

@@ -1,67 +1,71 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://yourdomain.com/blog.html</loc>
-    <lastmod>2026-09-18T18:48:23.535Z</lastmod>
+    <loc>https://krotovina.ca/blog.html</loc>
+    <lastmod>2026-11-21T18:35:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://yourdomain.com/index.html</loc>
-    <lastmod>2026-09-18T18:51:19.771Z</lastmod>
+    <loc>https://krotovina.ca/index.html</loc>
+    <lastmod>2026-11-21T18:35:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://yourdomain.com/posts/soil-landscape-grids-review/soil-grids-post.html</loc>
-    <lastmod>2026-10-11T12:58:03.802Z</lastmod>
+    <loc>https://krotovina.ca/posts/soil-landscape-grids-review/soil-grids-post.html</loc>
+    <lastmod>2026-11-21T18:35:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://yourdomain.com/posts/fixed-depth-vs-esm/index.html</loc>
-    <lastmod>2026-11-15T12:40:57.089Z</lastmod>
+    <loc>https://krotovina.ca/posts/fixed-depth-vs-esm/index.html</loc>
+    <lastmod>2026-11-21T18:35:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://yourdomain.com/posts/canola-seeding-dates/index.html</loc>
-    <lastmod>2026-11-06T19:09:04.919Z</lastmod>
+    <loc>https://krotovina.ca/posts/canola-seeding-dates/index.html</loc>
+    <lastmod>2026-11-21T18:35:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://yourdomain.com/posts/som-climate-cycles/index.html</loc>
-    <lastmod>2026-09-20T17:51:53.771Z</lastmod>
+    <loc>https://krotovina.ca/posts/som-climate-cycles/index.html</loc>
+    <lastmod>2026-11-21T18:35:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://yourdomain.com/posts/detecting-soil-carbon-change/detecting-soil-carbon-change.html</loc>
-    <lastmod>2026-10-26T00:04:01.244Z</lastmod>
+    <loc>https://krotovina.ca/posts/soil-health-business-case/index.html</loc>
+    <lastmod>2026-11-28T13:58:20.717Z</lastmod>
   </url>
   <url>
-    <loc>https://yourdomain.com/contact.html</loc>
-    <lastmod>2026-09-18T14:21:08.562Z</lastmod>
+    <loc>https://krotovina.ca/posts/sampling-designs/index.html</loc>
+    <lastmod>2026-11-21T18:35:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://yourdomain.com/services.html</loc>
-    <lastmod>2026-09-17T23:27:03.299Z</lastmod>
+    <loc>https://krotovina.ca/services.html</loc>
+    <lastmod>2026-11-21T18:35:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://yourdomain.com/posts/sampling-designs/index.html</loc>
-    <lastmod>2026-11-19T21:02:10.956Z</lastmod>
+    <loc>https://krotovina.ca/contact.html</loc>
+    <lastmod>2026-11-21T18:35:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://yourdomain.com/posts/soc-crop-yields/index.html</loc>
-    <lastmod>2026-09-18T18:45:48.735Z</lastmod>
+    <loc>https://krotovina.ca/posts/detecting-soil-carbon-change/detecting-soil-carbon-change.html</loc>
+    <lastmod>2026-11-21T18:35:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://yourdomain.com/posts/notill-carbon-sequestration/index.html</loc>
-    <lastmod>2026-09-20T17:47:41.913Z</lastmod>
+    <loc>https://krotovina.ca/posts/soc-crop-yields/index.html</loc>
+    <lastmod>2026-11-21T18:35:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://yourdomain.com/posts/soc-vs-sic/soc-vs-sic-post.html</loc>
-    <lastmod>2026-10-18T13:28:11.361Z</lastmod>
+    <loc>https://krotovina.ca/posts/notill-carbon-sequestration/index.html</loc>
+    <lastmod>2026-11-21T18:35:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://yourdomain.com/posts/plume-sampling/index.html</loc>
-    <lastmod>2026-11-09T17:24:50.536Z</lastmod>
+    <loc>https://krotovina.ca/posts/soc-vs-sic/soc-vs-sic-post.html</loc>
+    <lastmod>2026-11-21T18:35:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://yourdomain.com/posts/canola-climate-scenarios/canola-climate-post.html</loc>
-    <lastmod>2026-09-18T19:00:52.372Z</lastmod>
+    <loc>https://krotovina.ca/posts/plume-sampling/index.html</loc>
+    <lastmod>2026-11-21T18:35:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://yourdomain.com/about.html</loc>
-    <lastmod>2026-09-20T01:41:12.976Z</lastmod>
+    <loc>https://krotovina.ca/posts/canola-climate-scenarios/canola-climate-post.html</loc>
+    <lastmod>2026-11-21T18:35:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://krotovina.ca/about.html</loc>
+    <lastmod>2026-11-21T18:35:00.000Z</lastmod>
   </url>
 </urlset>
