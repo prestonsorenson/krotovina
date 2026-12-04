@@ -10,7 +10,205 @@
 <atom:link href="https://krotovina.ca/blog.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Sun, 29 Nov 2026 05:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>You Can’t Out-Farm Your Parent Material</title>
+  <link>https://krotovina.ca/posts/parent-material-soc/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>At producer meetings for the Regenerative Alberta Living Lab, one question kept coming up: “I am doing all the right things. Why is my soil carbon lower than my neighbours’?”</p>
+<p>It is a fair question, and the answer is often not management. This article summarizes the analysis behind my talk at the Western Canada Conference on Soil Health and Grazing (December 8 to 10, 2026), which asks how much of the difference in soil organic carbon (SOC) between fields comes from the material the soil formed in.</p>
+<section id="soil-health-research-centres-on-management" class="level2">
+<h2 class="anchored" data-anchor-id="soil-health-research-centres-on-management">Soil health research centres on management</h2>
+<p>Most soil health work asks what management does to soil (e.g.&nbsp;tillage, cover crops, grazing, rotations). Parent material, the geological material the soil formed in, usually appears only in the site description, if at all. Yet the classic soil forming factors (climate, organisms, relief, parent material and time) have not stopped operating because we started measuring soil health and thinking about how we can influence it with management.</p>
+<p>Recent work supports this. Across US sites, soil health indicators clustered far more by soil type than by management: soil suborder explained 40% of the variation in indicators, compared with 6% for management (<a href="https://doi.org/10.1016/j.agee.2025.110203">Dynarski et al.&nbsp;2026</a>, <em>Agriculture, Ecosystems and Environment</em> 399:110203). Climate and parent material set the baseline, and management works within it.</p>
+</section>
+<section id="the-canadian-prairies-are-a-glacial-landscape" class="level2">
+<h2 class="anchored" data-anchor-id="the-canadian-prairies-are-a-glacial-landscape">The Canadian Prairies are a glacial landscape</h2>
+<p>Most of the Canadian Prairies were shaped by glaciation, and Alberta’s surficial geology map shows how much: about 77% of the province is covered by glacial sediments (<a href="https://ags.aer.ca/publications/MAP_601.html">Fenton et al.&nbsp;2013</a>, AER/AGS Map 601). The main types of glacial parent materials differ a lot in texture:</p>
+<ul>
+<li><strong>Moraine (till), about 52% in total.</strong> Material deposited directly by glacial ice: a mix of clay, silt, sand and stones. This includes undivided moraine (24%), stagnant ice (hummocky) moraine (19%), fluted moraine (7%) and ice-thrust moraine (2%).</li>
+<li><strong>Glaciolacustrine, 18%.</strong> Sediments deposited in or along glacial lakes, mostly fine sand, silt and clay.</li>
+<li><strong>Glaciofluvial, 4%.</strong> Sediments sorted by glacial meltwater, often sandy and gravelly.</li>
+<li><strong>Eolian, 3%.</strong> Wind-blown sand and silt, including dunes and sand sheets.</li>
+</ul>
+<p>Water and wind sort sediment by grain size. That sorting is why glaciofluvial and eolian deposits tend to be coarse, and coarse soils hold less water.</p>
+</section>
+<section id="the-data" class="level2">
+<h2 class="anchored" data-anchor-id="the-data">The data</h2>
+<p>The analysis uses two independent sampling campaigns with the same depth increments:</p>
+<div id="tbl-data" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-data-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: The two datasets.
+</figcaption>
+<div aria-describedby="tbl-data-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Alberta</th>
+<th>Saskatchewan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Project</td>
+<td>Regenerative Alberta Living Lab</td>
+<td>Saskatchewan pasture and rangeland carbon project</td>
+</tr>
+<tr class="even">
+<td>Land use</td>
+<td>Cropland and pasture</td>
+<td>Pasture and rangelands only</td>
+</tr>
+<tr class="odd">
+<td>Sampling</td>
+<td>830 cores, 77 sites</td>
+<td>751 cores, 55 sites</td>
+</tr>
+<tr class="even">
+<td>Depths</td>
+<td>0-15, 15-30, 30-60, 60-100 cm</td>
+<td>0-15, 15-30, 30-60, 60-100 cm</td>
+</tr>
+<tr class="odd">
+<td>Parent material</td>
+<td>AGRASID mode of deposition</td>
+<td>Saskatchewan Detailed Soil Survey</td>
+</tr>
+<tr class="even">
+<td>Texture</td>
+<td>Pending</td>
+<td>Measured sand, silt and clay (0-30 cm)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="how-parent-material-was-separated-from-climate" class="level2">
+<h2 class="anchored" data-anchor-id="how-parent-material-was-separated-from-climate">How parent material was separated from climate</h2>
+<p>Climate is the biggest control on Prairie SOC, so the first step was to remove it:</p>
+<ol type="1">
+<li><strong>Predict SOC from climate.</strong> A generalized additive model (GAM) predicted SOC from growing-season mean temperature, mean annual precipitation (both from ERA5) and depth, with a random effect for site. This gives what each layer “should” hold for its climate.</li>
+<li><strong>Compare with what was measured.</strong> Each layer sits above or below its climate expectation.</li>
+<li><strong>Ask what explains the difference.</strong> Parent material (mode of deposition, with glacial till as the reference) was added to the model. Then, in Saskatchewan, available water holding capacity (AWHC), estimated from measured sand and clay with Saxton and Rawls (2006), was added to see how much of the parent material effect it accounts for.</li>
+</ol>
+<p>SOC was modelled on a log scale, and effects read as percent differences. Models were fitted for both SOC content (g/kg) and fine-earth SOC stock (Mg C/ha). Only soil survey polygons with a single mode of deposition were used, peat and organic layers were excluded, and parent material classes needed at least three sites.</p>
+</section>
+<section id="coarse-water-sorted-soils-hold-less-carbon" class="level2">
+<h2 class="anchored" data-anchor-id="coarse-water-sorted-soils-hold-less-carbon">Coarse, water-sorted soils hold less carbon</h2>
+<div id="fig-ab-content" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ab-content-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://krotovina.ca/posts/parent-material-soc/ab_soc_content.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ab-content-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Measured SOC content relative to the climate expectation by parent material and depth, Alberta. The dashed line is the climate expectation.
+</figcaption>
+</figure>
+</div>
+<p>In the Alberta dataset, glacial till soils sit above their climate expectation near the surface, while glaciofluvial soils sit below it in the top 30 cm (Figure&nbsp;1). The spread within each class is wide: some glaciofluvial layers are well above expectation, and some till layers well below.</p>
+<div id="fig-pm" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-pm-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://krotovina.ca/posts/parent-material-soc/pm_effects.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pm-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Difference in SOC from till at the same climate, by parent material. Climate-adjusted GAMs with a site random effect, 0 to 100 cm layers. Lines are 95% confidence intervals. Shaded rows are coarse, water-sorted materials. Fluvial and lacustrine labels in the Saskatchewan Detailed Soil Survey refer to predominantly glaciofluvial and glaciolacustrine sediments, not postglacial sediments.
+</figcaption>
+</figure>
+</div>
+<p>The climate-adjusted model results (Figure&nbsp;2) show the same pattern in both provinces:</p>
+<ul>
+<li><strong>Glaciofluvial soils (labelled as fluvial in the Saskatchewan soil survey polygons) hold less carbon than glacial till at the same climate.</strong> Across 0 to 100 cm, SOC content was 22% lower in Alberta and 15% lower in Saskatchewan, and SOC stocks were 12% and 16% lower compared to till. In the top 30 cm, stocks were 18% lower in Alberta (95% CI 7 to 27% lower) and 19% lower in Saskatchewan (95% CI 9 to 28% lower).</li>
+<li><strong>Fluvio-eolian soils had the largest deficit,</strong> about 35% lower in stock in both provinces, but these estimates rest on only three to five sites per province.</li>
+<li><strong>Lacustrine results were mixed.</strong> Glaciolacustrine soils in Alberta had slightly higher stocks than till, while lacustrine soils in Saskatchewan were somewhat lower. For both datasets the lacustrine sites were from coarser lacustrine sediments, so this does not include data from fine textured Vertisolic lacustrine soils, for example.</li>
+</ul>
+<p>The two provinces differ in land use (Alberta includes some cropland, Saskatchewan is grassland only), sampling teams and soil survey sources, so the agreement on coarse soils is the most convincing part of the result.</p>
+</section>
+<section id="water-holding-capacity-explains-the-pattern" class="level2">
+<h2 class="anchored" data-anchor-id="water-holding-capacity-explains-the-pattern">Water holding capacity explains the pattern</h2>
+<div id="fig-awhc" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-awhc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://krotovina.ca/posts/parent-material-soc/awhc_effect.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-awhc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Effect of available water holding capacity on SOC after accounting for climate and site, Saskatchewan. Shaded band is the 95% confidence interval.
+</figcaption>
+</figure>
+</div>
+<p>The mechanism for the lower SOC contents given the same climate is likely less available water. In Saskatchewan, where sand and clay were measured, SOC rises steadily with available water holding capacity after accounting for climate and site (Figure&nbsp;3). Soils at the low end of the range hold roughly half as much carbon as those in the middle.</p>
+<p>When AWHC is added to the model, it explains about 90% of the fluvial deficit in Saskatchewan. That is consistent with a simple mechanism: coarse soils hold less plant-available water, so they grow less biomass, return less carbon to the soil, and protect less of it on fine mineral surfaces.</p>
+</section>
+<section id="topography-matters-too" class="level2">
+<h2 class="anchored" data-anchor-id="topography-matters-too">Topography matters too</h2>
+<div id="fig-slope" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-slope-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://krotovina.ca/posts/parent-material-soc/slope_position.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-slope-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: SOC by slope position in Saskatchewan grasslands, 0 to 30 cm, relative to upper slopes. Climate-adjusted GAMs with a site random effect. Bars are 95% confidence intervals.
+</figcaption>
+</figure>
+</div>
+<p>Parent material is not the only inherent factor. In the Saskatchewan grassland dataset, lower slopes held 29% more SOC stock in the top 30 cm compared to upper slopes, and mid slopes had 13% more (Figure&nbsp;4). Water again is the likely link: lower slopes collect water and upper slopes shed water.</p>
+</section>
+<section id="what-this-means-for-soil-health" class="level2">
+<h2 class="anchored" data-anchor-id="what-this-means-for-soil-health">What this means for soil health</h2>
+<p><strong>Compare like with like.</strong> Judge a field against soils with the same parent material, texture and climate. Benchmarks that ignore inherent properties will be misleading.</p>
+<p><strong>Low carbon is not always poor management.</strong> A sandy field below the regional average may be doing well for its inherent properties. Its baseline is simply lower. That is the answer to the question from the producer meetings.</p>
+<p><strong>Track change, not just levels.</strong> Change over time on the same field is the fairest measure of management, because the parent material stays the same.</p>
+<p><strong>Stratify programs and maps.</strong> Carbon programs and soil health benchmarks should account for parent material and texture. A coarse-textured field held to a regional baseline will look like it is underperforming, and a baseline set without texture may be too high to reach. On the other hand, a poorly managed fine-textured field may exceed benchmarks despite a need for substantial management improvements.</p>
+<p>None of this means management does not matter. Fields on the same parent material vary widely (Figure&nbsp;1), and that spread is where management shows up. Climate sets the level, parent material and relief shift it, and management works within that range.</p>
+</section>
+<section id="limitations" class="level2">
+<h2 class="anchored" data-anchor-id="limitations">Limitations</h2>
+<ul>
+<li><strong>The results are associations.</strong> Parent material classes also differ in landscape position, land use history and drainage, and the model cannot fully separate these.</li>
+<li><strong>Concentrations and fixed-depth stocks.</strong> Stocks were calculated to fixed depths, not on an equivalent soil mass basis (see my <a href="https://krotovina.ca/posts/fixed-depth-vs-esm/">earlier article on fixed depth vs ESM</a>). Alberta stocks were corrected for coarse fragments; the Saskatchewan dataset did not have that available at the time of writing this article.</li>
+<li><strong>Regional climate data.</strong> ERA5 is coarse relative to field-scale differences in climate.</li>
+<li><strong>Small samples for some classes.</strong> Fluvio-eolian estimates rest on three to five sites per province.</li>
+<li><strong>Texture to 30 cm only.</strong> The AWHC analysis uses sand and clay measured in the top 30 cm, and texture data for Alberta are still pending.</li>
+<li><strong>Parent material from soil survey polygons.</strong> Survey polygons are mapped at a coarse scale, and a single mapped mode of deposition can hide variation within a polygon.</li>
+</ul>
+</section>
+<section id="acknowledgments" class="level2">
+<h2 class="anchored" data-anchor-id="acknowledgments">Acknowledgments</h2>
+<p>Special thanks to Kimberly Cornish from the Food Water Wellness Foundation for being the visionary behind the Regenerative Alberta Living Lab and for being instrumental in coming up with the ideas for this analysis.</p>
+<p>Thanks to the producers in the Regenerative Alberta Living Lab, whose questions started this analysis, and to the University of Saskatchewan, University of Alberta and Agriculture and Agri-Food Canada researchers on the Saskatchewan Ministry of Agriculture, Saskatchewan Cattlemen’s Association, and Ducks Unlimited funded pasture and rangeland carbon project.</p>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<p>Dynarski, K. A., et al.&nbsp;2026. <em>Agriculture, Ecosystems and Environment</em> 399: 110203.</p>
+<p>Fenton, M. M., Waters, E. J., Pawley, S. M., Atkinson, N., Utting, D. J. and Mckay, K. 2013. Surficial geology of Alberta. AER/AGS Map 601.</p>
+<p>Saxton, K. E. and Rawls, W. J. 2006. Soil water characteristic estimates by texture and organic matter for hydrologic solutions. <em>Soil Science Society of America Journal</em> 70: 1569-1578.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>soil carbon</category>
+  <category>soil health</category>
+  <category>parent material</category>
+  <category>Alberta</category>
+  <category>Saskatchewan</category>
+  <guid>https://krotovina.ca/posts/parent-material-soc/</guid>
+  <pubDate>Sun, 06 Dec 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://krotovina.ca/posts/parent-material-soc/pm_effects.png" medium="image" type="image/png" height="57" width="144"/>
+</item>
 <item>
   <title>Soil Health Under Tight Margins: The Business Case Producers Actually Face</title>
   <link>https://krotovina.ca/posts/soil-health-business-case/</link>
