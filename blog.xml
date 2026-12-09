@@ -10,7 +10,159 @@
 <atom:link href="https://krotovina.ca/blog.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Sun, 06 Dec 2026 05:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 07:00:00 GMT</lastBuildDate>
+<item>
+  <title>Benchmarks Need to Consider Natural Soil Variability: How Many Samples Will a Prairie Soil Health Benchmark Take?</title>
+  <dc:creator>Preston Sorenson</dc:creator>
+  <link>https://krotovina.ca/posts/soil-diversity/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>In my last article I argued that you can’t out-farm your parent material. Since then I have been thinking about how much diversity in soil there is across the Canadian Prairies, and what that means for anyone trying to measure soil health.</p>
+<p>Most of my work uses remote sensing, machine learning, AI tools and biogeochemical process models, and I am always keen to learn new tools. But I think it is worth going back to the basic understanding of soil built during the Prairie soil surveys of the 1960s, 70s and 80s. We now have artificial neural networks and large language models. The surveyors had shovels, soil pits, their own biological neural networks and a lot of argument. With those tools they built a mental model of Prairie soil diversity that I think still holds up today, and they did a remarkable job.</p>
+<p>At the local scale, a soil is best described by its soil series: a particular soil subgroup formed on a particular parent material. The subgroup level matters. Soils in the same order can be very different. Under the Canadian System of Soil Classification, a Gleyed Black Chernozem and an Orthic Brown Chernozem are both Chernozems, but they differ a great deal in soil organic carbon (SOC) and biological activity.</p>
+<p>Given the high level of natural variability, soil health benchmarks should be specific to the soil. This article asks a practical question that follows from that: how many samples does it take to build them?</p>
+<section id="how-diverse-are-prairie-soils" class="level2">
+<h2 class="anchored" data-anchor-id="how-diverse-are-prairie-soils">How diverse are Prairie soils?</h2>
+<p>I compiled the detailed soil surveys for Alberta, Saskatchewan and Manitoba and clipped them to the agricultural soil zones (Brown, Dark Brown, Black, Dark Gray and Gray). That covers about 65 million hectares.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://krotovina.ca/posts/soil-diversity/map1_dominant_soil.png" class="img-fluid figure-img"></p>
+<figcaption>Dominant soil in each survey polygon.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://krotovina.ca/posts/soil-diversity/map2_parent_material.png" class="img-fluid figure-img"></p>
+<figcaption>Dominant parent material in each survey polygon.</figcaption>
+</figure>
+</div>
+<p>At the broad level the pattern is familiar: Brown, Dark Brown and Black Chernozems running from the dry southwest to the moister north and east, with Luvisols beyond them. Till covers about 47% of the area and glaciolacustrine sediments about 25%. But Solonetzic, Vertisolic, Gleysolic and Regosolic soils are scattered through every zone, and fluvial, glaciofluvial and eolian materials cut across all of them.</p>
+<p>When soil and parent material are combined, the picture breaks up quickly.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://krotovina.ca/posts/soil-diversity/map3_soil_parent_material.png" class="img-fluid figure-img"></p>
+<figcaption>Dominant soil and parent material combination in each survey polygon. Only the 14 largest combinations are coloured.</figcaption>
+</figure>
+</div>
+<p>The largest single combination, Black Chernozem on till, covers only 15% of the region. The 14 largest combinations together cover 73%, and the remaining 27% is spread across another 61 combinations. And this map is a simplification. It groups the Chernozems by great group, groups the other soils by order, and shows only the largest component of each map polygon.</p>
+<p>At the level the surveyors actually mapped, the numbers are larger again:</p>
+<ul>
+<li>2,132 named soils (series) across the three provinces</li>
+<li>129 subgroups, including 39 Chernozemic subgroups</li>
+<li>437 subgroup by parent material combinations, of which 102 are needed to cover 90% of the area</li>
+</ul>
+</section>
+<section id="why-benchmarks-have-to-be-soil-specific" class="level2">
+<h2 class="anchored" data-anchor-id="why-benchmarks-have-to-be-soil-specific">Why benchmarks have to be soil specific</h2>
+<p>A soil health benchmark is only useful if it tells a producer whether a field is doing well <em>for that soil</em>. If the benchmark is a regional average, a field can sit above or below it purely because of its inherent soil properties, and the producer has no way of separating that from the effect of management.</p>
+<p>The historic Saskatchewan organic matter survey shows how large this effect is. It holds A horizon organic matter (OM) values, measured by loss on ignition, for over 4,000 samples on about 1,700 quarter sections. After matching each sample to its soil series, two units make a useful contrast:</p>
+<table class="caption-top table">
+<caption>Percentiles of A horizon OM (%) for two soil units, historic Saskatchewan OM survey.</caption>
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Soil unit</th>
+<th>5th</th>
+<th>25th</th>
+<th>50th</th>
+<th>75th</th>
+<th>95th</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Orthic Black Chernozem on glaciolacustrine</td>
+<td>4.7</td>
+<td>6.2</td>
+<td>7.3</td>
+<td>8.9</td>
+<td>10.6</td>
+</tr>
+<tr class="even">
+<td>Orthic Brown Chernozem on till</td>
+<td>2.0</td>
+<td>2.4</td>
+<td>2.9</td>
+<td>3.5</td>
+<td>4.4</td>
+</tr>
+</tbody>
+</table>
+<p>A field with 5.5% OM is below the 25th percentile for an Orthic Black on glaciolacustrine, and above the 95th percentile for an Orthic Brown on till. The same number means poor performance on one soil and exceptional performance on the other. Against a single provincial average of about 5%, both fields would look roughly “average”, which tells the producer nothing.</p>
+<p>A common response is to set benchmarks by soil zone or ecodistrict. That solves part of the problem. Soil zones and ecodistricts are largely drawn around climate and the vegetation that goes with it, so a zone-based benchmark stops a Brown soil field from being compared with a Black soil field. But it does not deal with parent material or topography, which vary over much shorter distances. On the Prairies, the parent material can change from a clay loam till in one field to a sandy glaciofluvial deposit in the next. Within a single field, knolls, mid slopes and depressions can differ in OM and SOC as much as fields many kilometres apart.</p>
+<p>The survey data show how much diversity remains inside each zone. Even in the Brown soil zone, the most uniform, it takes 27 subgroup by parent material units to cover 90% of the area. The Black soil zone needs 40, and the Dark Gray zone needs 58 on only about 6 million hectares. A zone-based benchmark averages across all of these. In my parent material analysis of pasture and rangeland sites, glaciofluvial soils held 15 to 22% less SOC than till, and lower slopes held 29% more SOC in the top 30 cm than upper slopes, after accounting for climate. Those are differences a zone benchmark cannot see.</p>
+</section>
+<section id="why-an-average-is-not-enough" class="level2">
+<h2 class="anchored" data-anchor-id="why-an-average-is-not-enough">Why an average is not enough</h2>
+<p>This also shows why a benchmark needs a distribution and not only a mean. Knowing that the average OM for a soil is 7.3% says little about whether 6.5% is a problem. Knowing that 6.5% sits between the 25th and 50th percentile does. A useful benchmark tells a producer where their field ranks among fields on the same soil.</p>
+<p>Distributions take more data than averages, and the tails take the most. To estimate a percentile within ±10% of its true value with 95% confidence, the number of sites needed depends on the within-unit coefficient of variation (CV). In the Saskatchewan OM data, the median CV within a subgroup by parent material unit was 0.32 (interquartile range 0.28 to 0.38). At that level of variability:</p>
+<ul>
+<li>about 65 sites per unit estimate the median</li>
+<li>about 77 sites per unit estimate the 25th to 75th percentiles</li>
+<li>about 185 sites per unit estimate the 5th to 95th percentiles</li>
+</ul>
+<p>These numbers assume a lognormal distribution. When I resampled the best sampled units directly, the 5th percentile often needed more sites than this, because OM has a long lower tail from eroded knolls and from coarser textured materials within the same parent material class. So 185 is a floor for the tails, not a ceiling.</p>
+</section>
+<section id="how-many-sites-in-total" class="level2">
+<h2 class="anchored" data-anchor-id="how-many-sites-in-total">How many sites in total?</h2>
+<p>Multiplying the sites per unit by the number of units gives the scale of the task.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://krotovina.ca/posts/soil-diversity/fig_sample_numbers.png" class="img-fluid figure-img"></p>
+<figcaption>Total sites needed for soil specific benchmarks at different levels of soil coverage.</figcaption>
+</figure>
+</div>
+<p>Covering half of the region’s area (18 units) to the quartiles takes about 1,400 sites. Covering 90% of the area (102 units) to the 5th and 95th percentiles takes about 19,000. Covering every unit over 10,000 hectares takes about 50,000.</p>
+</section>
+<section id="what-this-means" class="level2">
+<h2 class="anchored" data-anchor-id="what-this-means">What this means</h2>
+<p>Soil specific benchmarks are achievable, but only if this level of sampling is funded. A few hundred sites spread across a province can describe the average soil, but cannot say much about any one soil. Every additional soil type adds its own sampling requirement. Predictive soil mapping and hierarchical models can help by borrowing strength between related soils, so rare units do not each need 185 sites. But they still need a dense, well distributed set of measured sites to learn from.</p>
+<p>Without that investment, the only viable option is to compare the same land with itself over time. That reduces the inherent soil variability problem. But as I discussed in earlier articles, properties like SOC change slowly and vary a great deal within a field. To detect a realistic change in SOC with reasonable statistical power, the minimum detectable difference means waiting at least 10 to 15 years between sampling events. That is a long time for a producer making management decisions, and for a program trying to show results. Other soil health metrics such as aggregate stability are likely more responsive to change and may provide actionable information over shorter time periods.</p>
+<p>Both options cost something: money for benchmark sampling, or time for repeated sampling. I think it is better to be clear about that trade-off than to publish benchmarks that cannot tell a producer whether their soil or their management is driving the number.</p>
+</section>
+<section id="limitations" class="level2">
+<h2 class="anchored" data-anchor-id="limitations">Limitations</h2>
+<ul>
+<li><strong>Map polygons are not point data.</strong> Detailed soil survey polygons are mostly complexes, so the soil named for a polygon is not always the soil at a given point. The maps show only the largest component of each polygon.</li>
+<li><strong>Classification choices.</strong> I used the first parent material listed for each component, and merged provincial parent material codes into common classes. About 11% of the soil area has undifferentiated parent material, which hides some real diversity.</li>
+<li><strong>Series names are provincial.</strong> No series name is shared between provinces, so the pooled count of 2,132 overstates how many truly distinct soils there are. The subgroup by parent material counts avoid this problem.</li>
+<li><strong>The CV comes from one dataset.</strong> It is based on historic A horizon OM from Saskatchewan, measured by loss on ignition, mostly from cropland. Variability in Alberta, Manitoba, or under perennial forage and rangeland may differ.</li>
+<li><strong>Loss on ignition.</strong> LOI can overestimate OM in calcareous and fine textured soils. I assumed this mainly shifts the level of OM and not its relative spread, but that is an assumption.</li>
+<li><strong>A horizon concentration, not stocks.</strong> The OM data are concentrations in the A horizon, whose thickness varies across the landscape. A benchmark for SOC stocks to a fixed depth or equivalent soil mass would also have to account for variation in depth and bulk density, and would likely need more samples.</li>
+<li><strong>Historic data.</strong> OM levels have likely changed since the survey was done. The sample size calculations depend on relative variability, not absolute levels, but the variability may also have changed.</li>
+<li><strong>Unmatched records and independence.</strong> About 8% of OM records had series codes that do not appear in the current survey tables and were left out. Several samples often came from the same quarter section, so they are not fully independent.</li>
+<li><strong>Sample size assumptions.</strong> The totals assume a single CV for every unit, a ±10% precision target, and independent sites. Different targets would change the numbers, but not the overall message.</li>
+</ul>
+</section>
+<section id="data-sources" class="level2">
+<h2 class="anchored" data-anchor-id="data-sources">Data sources</h2>
+<ul>
+<li>Detailed Soil Surveys of Alberta, Saskatchewan and Manitoba, v3 compilation (Alberta 2014, Saskatchewan 2017, Manitoba 2016).</li>
+<li>Soil zones of western Canada.</li>
+<li>Historic Saskatchewan organic matter soil survey (A horizon OM by loss on ignition).</li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <category>soil health</category>
+  <category>sampling</category>
+  <category>soil survey</category>
+  <category>benchmarks</category>
+  <guid>https://krotovina.ca/posts/soil-diversity/</guid>
+  <pubDate>Sun, 13 Dec 2026 07:00:00 GMT</pubDate>
+</item>
 <item>
   <title>You Can’t Out-Farm Your Parent Material</title>
   <link>https://krotovina.ca/posts/parent-material-soc/</link>
@@ -206,7 +358,7 @@ Figure&nbsp;4: SOC by slope position in Saskatchewan grasslands, 0 to 30 cm, rel
   <category>Alberta</category>
   <category>Saskatchewan</category>
   <guid>https://krotovina.ca/posts/parent-material-soc/</guid>
-  <pubDate>Sun, 06 Dec 2026 05:00:00 GMT</pubDate>
+  <pubDate>Sun, 06 Dec 2026 07:00:00 GMT</pubDate>
   <media:content url="https://krotovina.ca/posts/parent-material-soc/pm_effects.png" medium="image" type="image/png" height="57" width="144"/>
 </item>
 <item>
@@ -445,7 +597,7 @@ Figure&nbsp;1: Yield gain needed to break even as a share of Saskatchewan Black 
   <category>farm economics</category>
   <category>carbon markets</category>
   <guid>https://krotovina.ca/posts/soil-health-business-case/</guid>
-  <pubDate>Sun, 29 Nov 2026 05:00:00 GMT</pubDate>
+  <pubDate>Sun, 29 Nov 2026 07:00:00 GMT</pubDate>
   <media:content url="https://krotovina.ca/posts/soil-health-business-case/breakeven_yield.png" medium="image" type="image/png" height="93" width="144"/>
 </item>
 <item>
@@ -1162,7 +1314,7 @@ font-style: inherit;">mask</span>(cov, frame)</span></code></pre></div></div>
   <category>predictive soil mapping</category>
   <category>R</category>
   <guid>https://krotovina.ca/posts/sampling-designs/</guid>
-  <pubDate>Thu, 19 Nov 2026 05:00:00 GMT</pubDate>
+  <pubDate>Thu, 19 Nov 2026 07:00:00 GMT</pubDate>
   <media:content url="https://krotovina.ca/posts/sampling-designs/design_maps.png" medium="image" type="image/png" height="60" width="144"/>
 </item>
 <item>
@@ -2393,7 +2545,7 @@ font-style: inherit;">"ESM change (Mg C/ha)"</span>))</span></code></pre></div><
   <category>soil measurement</category>
   <category>soil data</category>
   <guid>https://krotovina.ca/posts/fixed-depth-vs-esm/</guid>
-  <pubDate>Fri, 13 Nov 2026 05:00:00 GMT</pubDate>
+  <pubDate>Fri, 13 Nov 2026 07:00:00 GMT</pubDate>
   <media:content url="https://krotovina.ca/posts/fixed-depth-vs-esm/esm_cumulative.png" medium="image" type="image/png" height="99" width="144"/>
 </item>
 <item>
@@ -2527,7 +2679,7 @@ font-style: inherit;">"ESM change (Mg C/ha)"</span>))</span></code></pre></div><
   <category>soil data</category>
   <category>soil measurement</category>
   <guid>https://krotovina.ca/posts/plume-sampling/</guid>
-  <pubDate>Mon, 09 Nov 2026 05:00:00 GMT</pubDate>
+  <pubDate>Mon, 09 Nov 2026 07:00:00 GMT</pubDate>
   <media:content url="https://krotovina.ca/posts/plume-sampling/plume_sparse.png" medium="image" type="image/png" height="136" width="144"/>
 </item>
 <item>
@@ -2731,7 +2883,7 @@ font-style: inherit;">"ESM change (Mg C/ha)"</span>))</span></code></pre></div><
   <category>climate scenarios</category>
   <category>crop yield</category>
   <guid>https://krotovina.ca/posts/canola-seeding-dates/</guid>
-  <pubDate>Fri, 06 Nov 2026 05:00:00 GMT</pubDate>
+  <pubDate>Fri, 06 Nov 2026 07:00:00 GMT</pubDate>
   <media:content url="https://krotovina.ca/posts/canola-seeding-dates/fig1_loss_by_seeding_date.png" medium="image" type="image/png" height="101" width="144"/>
 </item>
 <item>
@@ -2865,7 +3017,7 @@ font-style: inherit;">"ESM change (Mg C/ha)"</span>))</span></code></pre></div><
   <category>carbon markets</category>
   <category>soil measurement</category>
   <guid>https://krotovina.ca/posts/detecting-soil-carbon-change/detecting-soil-carbon-change.html</guid>
-  <pubDate>Fri, 23 Oct 2026 04:00:00 GMT</pubDate>
+  <pubDate>Fri, 23 Oct 2026 06:00:00 GMT</pubDate>
   <media:content url="https://krotovina.ca/posts/detecting-soil-carbon-change/power_vs_real_rates.png" medium="image" type="image/png" height="95" width="144"/>
 </item>
 <item>
@@ -2947,7 +3099,7 @@ font-style: inherit;">"ESM change (Mg C/ha)"</span>))</span></code></pre></div><
   <category>carbon markets</category>
   <category>soil measurement</category>
   <guid>https://krotovina.ca/posts/soc-vs-sic/soc-vs-sic-post.html</guid>
-  <pubDate>Sun, 18 Oct 2026 04:00:00 GMT</pubDate>
+  <pubDate>Sun, 18 Oct 2026 06:00:00 GMT</pubDate>
   <media:content url="https://krotovina.ca/posts/soc-vs-sic/sk_calcareous_soils.png" medium="image" type="image/png" height="159" width="144"/>
 </item>
 <item>
@@ -3049,7 +3201,7 @@ Note
   <category>soil data</category>
   <category>commentary</category>
   <guid>https://krotovina.ca/posts/soil-landscape-grids-review/soil-grids-post.html</guid>
-  <pubDate>Sun, 11 Oct 2026 04:00:00 GMT</pubDate>
+  <pubDate>Sun, 11 Oct 2026 06:00:00 GMT</pubDate>
   <media:content url="https://krotovina.ca/posts/soil-landscape-grids-review/contour_artifact.png" medium="image" type="image/png" height="82" width="144"/>
 </item>
 <item>
@@ -3100,7 +3252,7 @@ Note
   <category>soil monitoring</category>
   <category>climate variability</category>
   <guid>https://krotovina.ca/posts/som-climate-cycles/</guid>
-  <pubDate>Sun, 20 Sep 2026 04:00:00 GMT</pubDate>
+  <pubDate>Sun, 20 Sep 2026 06:00:00 GMT</pubDate>
   <media:content url="https://krotovina.ca/posts/som-climate-cycles/som_precipitation.png" medium="image" type="image/png" height="107" width="144"/>
 </item>
 <item>
@@ -3155,7 +3307,7 @@ Note
   <category>process modelling</category>
   <category>MMRV</category>
   <guid>https://krotovina.ca/posts/notill-carbon-sequestration/</guid>
-  <pubDate>Sun, 20 Sep 2026 04:00:00 GMT</pubDate>
+  <pubDate>Sun, 20 Sep 2026 06:00:00 GMT</pubDate>
   <media:content url="https://krotovina.ca/posts/notill-carbon-sequestration/soc_trajectory.png" medium="image" type="image/png" height="107" width="144"/>
 </item>
 <item>
@@ -3214,7 +3366,7 @@ Note
   <category>climate scenarios</category>
   <category>predictive modelling</category>
   <guid>https://krotovina.ca/posts/canola-climate-scenarios/canola-climate-post.html</guid>
-  <pubDate>Sat, 19 Sep 2026 04:00:00 GMT</pubDate>
+  <pubDate>Sat, 19 Sep 2026 06:00:00 GMT</pubDate>
   <media:content url="https://krotovina.ca/posts/canola-climate-scenarios/canola_climate_scenarios.png" medium="image" type="image/png" height="126" width="144"/>
 </item>
 <item>
@@ -3270,7 +3422,7 @@ Note
   <category>crop yield</category>
   <category>remote sensing</category>
   <guid>https://krotovina.ca/posts/soc-crop-yields/</guid>
-  <pubDate>Fri, 18 Sep 2026 04:00:00 GMT</pubDate>
+  <pubDate>Fri, 18 Sep 2026 06:00:00 GMT</pubDate>
   <media:content url="https://krotovina.ca/posts/soc-crop-yields/soc_map_saskatchewan.png" medium="image" type="image/png" height="133" width="144"/>
 </item>
 </channel>
